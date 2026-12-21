@@ -23,6 +23,12 @@ unset, the Gitea section is rendered with a notice.
 `GITLAB_TOKEN` (optional) authenticates against the GitLab REST API.
 If unset, the GitLab section is rendered with a notice.
 
+The README's Contents list is generated from its own headings (TOC marker
+block), and `stars.json` (path override: `STARS_JSON_PATH`) gets a
+machine-readable copy of the GitHub lists — name, slug, description, list
+URL and repos — for the website and other consumers. Lists themselves are
+managed declaratively in `lists.toml` via `scripts/reconcile_lists.py`.
+
 Each entry gets shields.io last-commit and star-count badges, rendered
 live at page-view time (no extra API calls needed to fetch that data).
 
@@ -33,6 +39,7 @@ import json
 import os
 import re
 import sys
+import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -48,6 +55,7 @@ GITEA_INSTANCE = os.environ.get("GITEA_URL", "https://gitea.com").rstrip("/")
 GITEA_API = f"{GITEA_INSTANCE}/api/v1"
 GITLAB_API = "https://gitlab.com/api/v4"
 README_PATH = os.environ.get("README_PATH", "README.md")
+STARS_JSON_PATH = os.environ.get("STARS_JSON_PATH", "stars.json")
 SRHT_SOURCE = os.environ.get("SRHT_SOURCE", "srht.md")
 UA = "awesome-stars-generator"
 
@@ -83,9 +91,10 @@ def github_graphql(query: str, variables: dict[str, Any], token: str) -> dict[st
 LISTS_QUERY = """
 query($listCursor: String) {
   viewer {
+    login
     lists(first: 50, after: $listCursor) {
       pageInfo { hasNextPage endCursor }
-      nodes { id name description }
+      nodes { id name description slug }
     }
   }
 }
@@ -154,6 +163,7 @@ def fetch_github_lists(token: str) -> list[dict[str, Any]] | None:
     try:
         while True:
             data = github_graphql(LISTS_QUERY, {"listCursor": cursor}, token)
+            login = data.get("viewer", {}).get("login") or ""
             conn = data.get("viewer", {}).get("lists")
             if conn is None:
                 log("  viewer.lists is null — falling back to flat list")
@@ -165,6 +175,8 @@ def fetch_github_lists(token: str) -> list[dict[str, Any]] | None:
                     {
                         "name": node["name"],
                         "description": node["description"],
+                        "slug": node["slug"],
+                        "url": f"https://github.com/stars/{login}/lists/{node['slug']}",
                         "items": items,
                     }
                 )
@@ -407,6 +419,80 @@ def build_total_block(counts: dict[str, int]) -> str:
     return f"**Total: {total} repos** ({breakdown})"
 
 
+def github_anchor(heading: str, used: dict[str, int]) -> str:
+    """Anchor GitHub gives a heading: lowercase, punctuation dropped, spaces to hyphens."""
+    kept = "".join(
+        ch for ch in heading.lower()
+        if ch in " -_" or unicodedata.category(ch)[0] in "LNM"
+    )
+    base = kept.replace(" ", "-")
+    n = used.get(base, 0)
+    used[base] = n + 1
+    return base if n == 0 else f"{base}-{n}"
+
+
+def build_toc_block(readme: str) -> str:
+    """Contents list built from the README's own # and ## headings, in order."""
+    used: dict[str, int] = {}
+    lines: list[str] = []
+    in_code = False
+    for ln in readme.split("\n"):
+        if ln.startswith("```"):
+            in_code = not in_code
+        if in_code:
+            continue
+        m = re.match(r"^(#{1,2}) (.+?)\s*$", ln)
+        if not m:
+            continue
+        level, text = len(m.group(1)), m.group(2)
+        label = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", text)
+        anchor = github_anchor(label, used)
+        if level == 1:
+            lines.append(f"- [{label}](#{anchor})")
+        elif lines and label != "Contents":
+            lines.append(f"    - [{label}](#{anchor})")
+    return "\n".join(lines)
+
+
+def write_stars_json(
+    github_lists: list[dict[str, Any]] | None,
+    github_all: list[dict[str, Any]],
+) -> None:
+    """Machine-readable export of the star lists for the website and agents."""
+    if github_lists is None:
+        log("  lists unavailable — not writing stars.json")
+        return
+
+    def repo(r: dict[str, Any]) -> dict[str, str]:
+        return {
+            "name": r["nameWithOwner"],
+            "url": r["url"],
+            "description": (r.get("description") or "").strip(),
+        }
+
+    in_lists = {it["nameWithOwner"] for lst in github_lists for it in lst["items"]}
+    doc = {
+        "lists": [
+            {
+                "name": lst["name"],
+                "slug": lst["slug"],
+                "description": lst["description"] or "",
+                "url": lst["url"],
+                "repos": [repo(r) for r in sorted(lst["items"], key=lambda x: x["nameWithOwner"].lower())],
+            }
+            for lst in github_lists
+        ],
+        "uncategorized": [
+            repo(r)
+            for r in sorted(github_all, key=lambda x: x["nameWithOwner"].lower())
+            if r["nameWithOwner"] not in in_lists
+        ],
+    }
+    with open(STARS_JSON_PATH, "w", encoding="utf-8", newline="\n") as f:
+        f.write(json.dumps(doc, indent=2, ensure_ascii=False))
+    log(f"wrote {STARS_JSON_PATH}")
+
+
 def splice_marker(readme: str, name: str, content: str) -> str:
     pattern = re.compile(
         rf"(<!--\s*{name}:START\s*-->)(.*?)(<!--\s*{name}:END\s*-->)",
@@ -474,11 +560,13 @@ def main() -> int:
     readme = splice_marker(readme, "CODEBERG", codeberg_block)
     readme = splice_marker(readme, "GITEA", gitea_block)
     readme = splice_marker(readme, "GITLAB", gitlab_block)
+    readme = splice_marker(readme, "TOC", build_toc_block(readme))
     # Trim trailing whitespace per line and drop any final newline.
     readme = "\n".join(ln.rstrip() for ln in readme.split("\n")).rstrip("\n")
     with open(README_PATH, "w", encoding="utf-8", newline="\n") as f:
         f.write(readme)
     log(f"wrote {README_PATH} ({len(readme)} bytes)")
+    write_stars_json(github_lists, github_all)
     return 0
 
 
