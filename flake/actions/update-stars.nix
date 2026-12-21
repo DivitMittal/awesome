@@ -59,7 +59,7 @@ in {
           uses = ghaPins.gitAutoCommit;
           "with" = {
             commit_message = "docs(stars): refresh GitHub, Codeberg, Gitea & GitLab stars in README";
-            file_pattern = "README.md";
+            file_pattern = "README.md stars.json";
           };
         }
       ];

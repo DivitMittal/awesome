@@ -3,6 +3,7 @@
     <img width=250 height=250 title='Awesome Logo' src='https://raw.githubusercontent.com/sindresorhus/awesome/refs/heads/main/media/logo.svg' alt="Awesome list's official logo"/>
     <p><a href='https://github.com/DivitMittal/'>@DivitMittal</a>'s FLOSS (Free/Libre open-source software) awesome list.</p>
     <p>GitHub, Codeberg, Gitea &amp; GitLab sections are auto-generated twice weekly by <a href='./scripts/update_stars.py'><code>nix run .#update-stars</code></a>. sourcehut content is sourced from <a href='./srht.md'><code>srht.md</code></a>.</p>
+    <p>GitHub star lists are declared in <a href='./lists.toml'><code>lists.toml</code></a> and synced with <code>nix run .#reconcile-lists</code>; a machine-readable copy lives in <a href='./stars.json'><code>stars.json</code></a>.</p>
     <div align='center'>
         <a href='https://github.com/DivitMittal/awesome'>
             <img src='https://img.shields.io/github/repo-size/DivitMittal/awesome?style=for-the-badge&logo=github' alt='repo-size'/>
@@ -36,40 +37,46 @@
 
 ## Contents
 
+<!-- TOC:START -->
 - [sourcehut](#sourcehut)
 - [GitLab](#gitlab)
 - [Gitea](#gitea)
 - [Codeberg](#codeberg)
 - [GitHub](#github)
-  - [Quant](#quant)
-  - [GitHub](#github-1)
-  - [nix](#nix)
-  - [MCP](#mcp)
-  - [neovim](#neovim)
-  - [CLI](#cli)
-  - [Android](#android)
-  - [macOS](#macos)
-  - [AI](#ai)
-  - [VSCode](#vscode)
-  - [GUI](#gui)
-  - [Windows](#windows)
-  - [Music & Audiophile](#music--audiophile)
-  - [Lang,LSP,DAP,Formatter,Linter](#langlspdapformatterlinter)
-  - [docs](#docs)
-  - [linux](#linux)
-  - [Python](#python)
-  - [TUI](#tui)
-  - [Keyboard](#keyboard)
-  - [Web Browser](#web-browser)
-  - [emacs](#emacs)
-  - [webdev](#webdev)
-  - [shell](#shell)
-  - [Notes](#notes)
-  - [Spotify](#spotify)
-  - [IoT](#iot)
-  - [web3](#web3)
-  - [yazi](#yazi)
-  - [Uncategorized](#uncategorized)
+    - [GUI](#gui)
+    - [Android](#android)
+    - [Lang,LSP,DAP,Formatter,Linter](#langlspdapformatterlinter)
+    - [CLI](#cli)
+    - [TUI](#tui)
+    - [AI](#ai)
+    - [privacy/security](#privacysecurity)
+    - [Web Browser](#web-browser)
+    - [infra](#infra)
+    - [emacs](#emacs)
+    - [Python](#python)
+    - [linux](#linux)
+    - [nix](#nix)
+    - [GitHub](#github-1)
+    - [IoT](#iot)
+    - [macOS](#macos)
+    - [Keyboard](#keyboard)
+    - [neovim](#neovim)
+    - [shell](#shell)
+    - [yazi](#yazi)
+    - [quant](#quant)
+    - [Notes](#notes)
+    - [Windows](#windows)
+    - [webdev](#webdev)
+    - [Design](#design)
+    - [web3](#web3)
+    - [Spotify](#spotify)
+    - [dev-tooling](#dev-tooling)
+    - [Music & Audiophile](#music--audiophile)
+    - [MCP](#mcp)
+    - [VSCode](#vscode)
+    - [docs](#docs)
+    - [Uncategorized](#uncategorized)
+<!-- TOC:END -->
 
 ---
 
