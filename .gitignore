@@ -32,3 +32,5 @@ GEMINI.md
 
 ## reconcile-lists pre-apply snapshots
 lists-snapshot-*.json
+__pycache__/
+*.pyc
