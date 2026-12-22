@@ -15,6 +15,10 @@ the file never names are not touched (but lose any list that gets deleted).
 Repos named in the file that are not starred are skipped with a warning,
 because adding a repo to a list stars it.
 
+Transient GitHub server errors are retried for reads, renames and membership
+changes (all safe to repeat), not for creates or deletes. If a run still
+stops partway, run it again: the plan is recomputed from GitHub's state.
+
 `--export` prints the current GitHub lists in `lists.toml` format instead.
 
 Auth: `GITHUB_TOKEN`, else `gh auth token`. The token must belong to the
@@ -56,7 +60,23 @@ def get_token() -> str:
     return out.stdout.strip()
 
 
-def graphql(query: str, variables: dict[str, Any], token: str) -> dict[str, Any]:
+def is_transient(errors: list[dict[str, Any]]) -> bool:
+    """GitHub's generic server-side failure, as opposed to a bad query or input."""
+    return all(
+        "something went wrong" in (e.get("message") or "").lower()
+        or e.get("type") in ("INTERNAL", "SERVICE_UNAVAILABLE", "TIMEOUT")
+        for e in errors
+    )
+
+
+def graphql(
+    query: str, variables: dict[str, Any], token: str, retry: bool = True
+) -> dict[str, Any]:
+    """Run one GraphQL request.
+
+    `retry=False` is for mutations that are not safe to repeat (create,
+    delete): a server error there may still have applied the change.
+    """
     body = json.dumps({"query": query, "variables": variables}).encode()
     for attempt in range(4):
         req = urllib.request.Request(
@@ -73,13 +93,18 @@ def graphql(query: str, variables: dict[str, Any], token: str) -> dict[str, Any]
                 payload = json.loads(resp.read())
         except urllib.error.HTTPError as e:
             # Secondary rate limits come back as 403/429 with Retry-After.
-            if e.code in (403, 429, 502) and attempt < 3:
-                wait = int(e.headers.get("Retry-After") or 60)
+            if e.code in (403, 429, 502, 503, 504) and retry and attempt < 3:
+                wait = int(e.headers.get("Retry-After") or 30 * (attempt + 1))
                 log(f"  HTTP {e.code}, waiting {wait}s before retrying")
                 time.sleep(wait)
                 continue
             raise
         if "errors" in payload:
+            if retry and attempt < 3 and is_transient(payload["errors"]):
+                wait = 15 * (attempt + 1)
+                log(f"  GitHub server error, waiting {wait}s before retrying")
+                time.sleep(wait)
+                continue
             raise RuntimeError(f"GraphQL errors: {payload['errors']}")
         return payload["data"]
     raise RuntimeError("unreachable")
@@ -297,8 +322,8 @@ def print_plan(p: dict[str, Any], current_count: int) -> None:
 
 
 def apply(p: dict[str, Any], token: str, delay: float) -> None:
-    def run(query: str, variables: dict[str, Any]) -> dict[str, Any]:
-        data = graphql(query, variables, token)
+    def run(query: str, variables: dict[str, Any], retry: bool = True) -> dict[str, Any]:
+        data = graphql(query, variables, token, retry)
         time.sleep(delay)
         return data
 
@@ -307,10 +332,10 @@ def apply(p: dict[str, Any], token: str, delay: float) -> None:
         run(UPDATE, {"id": cur["id"], "name": entry["name"], "description": entry.get("description", "")})
     for lst in p["deletes"]:
         log(f"deleting {lst['name']!r}")
-        run(DELETE, {"id": lst["id"]})
+        run(DELETE, {"id": lst["id"]}, retry=False)
     for entry in p["creates"]:
         log(f"creating {entry['name']!r}")
-        data = run(CREATE, {"name": entry["name"], "description": entry.get("description", "")})
+        data = run(CREATE, {"name": entry["name"], "description": entry.get("description", "")}, retry=False)
         p["resolved"][entry["name"]] = data["createUserList"]["list"]["id"]
     total = len(p["moves"])
     for i, m in enumerate(p["moves"], 1):
