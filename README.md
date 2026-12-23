@@ -43,6 +43,7 @@
 - [Gitea](#gitea)
 - [Codeberg](#codeberg)
 - [GitHub](#github)
+    - [Web Dev, Docs & Design](#web-dev-docs--design)
     - [Media & Spotify](#media--spotify)
     - [Networking & VPN](#networking--vpn)
     - [Android · Root & Mods](#android--root--mods)
@@ -51,7 +52,6 @@
     - [Keyboard & Input](#keyboard--input)
     - [Chat & Social](#chat--social)
     - [Notes & Productivity](#notes--productivity)
-    - [Web Dev, Docs & Design](#web-dev-docs--design)
     - [Web Browsers](#web-browsers)
     - [Privacy & Security](#privacy--security)
     - [DevOps & Infra](#devops--infra)
@@ -116,6 +116,37 @@ _No starred repos (or `GITEA_TOKEN` not configured)._
 
 <!-- GITHUB:START -->
 # [GitHub](https://github.com/)
+
+## Web Dev, Docs & Design
+
+<details>
+<summary>23 items</summary>
+
+- [asciidoctor/asciidoctor](https://github.com/asciidoctor/asciidoctor) ![last commit](https://img.shields.io/github/last-commit/asciidoctor/asciidoctor) ![stars](https://img.shields.io/github/stars/asciidoctor/asciidoctor?style=social) — :gem: A fast, open source text processor and publishing toolchain, written in Ruby, for converting AsciiDoc content to HTML 5, DocBook 5, and other formats.
+- [bastienlc/pdf-watermark](https://github.com/bastienlc/pdf-watermark) ![last commit](https://img.shields.io/github/last-commit/bastienlc/pdf-watermark) ![stars](https://img.shields.io/github/stars/bastienlc/pdf-watermark?style=social) — A python CLI tool to add watermarks to a PDF
+- [denoland/deno](https://github.com/denoland/deno) ![last commit](https://img.shields.io/github/last-commit/denoland/deno) ![stars](https://img.shields.io/github/stars/denoland/deno?style=social) — A modern runtime for JavaScript and TypeScript.
+- [getzola/zola](https://github.com/getzola/zola) ![last commit](https://img.shields.io/github/last-commit/getzola/zola) ![stars](https://img.shields.io/github/stars/getzola/zola?style=social) — A fast static site generator in a single binary with everything built-in. https://www.getzola.org
+- [github/markup](https://github.com/github/markup) ![last commit](https://img.shields.io/github/last-commit/github/markup) ![stars](https://img.shields.io/github/stars/github/markup?style=social) — Determines which markup library to use to render a content file (e.g. README) on GitHub
+- [GoogleChrome/lighthouse](https://github.com/GoogleChrome/lighthouse) ![last commit](https://img.shields.io/github/last-commit/GoogleChrome/lighthouse) ![stars](https://img.shields.io/github/stars/GoogleChrome/lighthouse?style=social) — Automated auditing, performance metrics, and best practices for the web.
+- [hakimel/reveal.js](https://github.com/hakimel/reveal.js) ![last commit](https://img.shields.io/github/last-commit/hakimel/reveal.js) ![stars](https://img.shields.io/github/stars/hakimel/reveal.js?style=social) — The HTML Presentation Framework
+- [jgm/pandoc](https://github.com/jgm/pandoc) ![last commit](https://img.shields.io/github/last-commit/jgm/pandoc) ![stars](https://img.shields.io/github/stars/jgm/pandoc?style=social) — Universal markup converter
+- [Leonxlnx/lumenshaders](https://github.com/Leonxlnx/lumenshaders) ![last commit](https://img.shields.io/github/last-commit/Leonxlnx/lumenshaders) ![stars](https://img.shields.io/github/stars/Leonxlnx/lumenshaders?style=social) — LUMEN, a generative shader studio. 9 WebGL2 art modes plus synth style blending, perfect-loop animation, gradient sets, share codes and PNG/WebM/GIF export. Zero dependencies.
+- [mermaid-js/mermaid-cli](https://github.com/mermaid-js/mermaid-cli) ![last commit](https://img.shields.io/github/last-commit/mermaid-js/mermaid-cli) ![stars](https://img.shields.io/github/stars/mermaid-js/mermaid-cli?style=social) — Command line tool for the Mermaid library
+- [microsoft/playwright](https://github.com/microsoft/playwright) ![last commit](https://img.shields.io/github/last-commit/microsoft/playwright) ![stars](https://img.shields.io/github/stars/microsoft/playwright?style=social) — Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.
+- [microsoft/TypeScript](https://github.com/microsoft/TypeScript) ![last commit](https://img.shields.io/github/last-commit/microsoft/TypeScript) ![stars](https://img.shields.io/github/stars/microsoft/TypeScript?style=social) — TypeScript is a superset of JavaScript that compiles to clean JavaScript output.
+- [moderncv/moderncv](https://github.com/moderncv/moderncv) ![last commit](https://img.shields.io/github/last-commit/moderncv/moderncv) ![stars](https://img.shields.io/github/stars/moderncv/moderncv?style=social) — A modern curriculum vitae class for LaTeX
+- [myollie/img2pdf](https://github.com/myollie/img2pdf) ![last commit](https://img.shields.io/github/last-commit/myollie/img2pdf) ![stars](https://img.shields.io/github/stars/myollie/img2pdf?style=social) — losslessly convert images to pdf
+- [nodejs/node](https://github.com/nodejs/node) ![last commit](https://img.shields.io/github/last-commit/nodejs/node) ![stars](https://img.shields.io/github/stars/nodejs/node?style=social) — Node.js JavaScript runtime ✨🐢🚀✨
+- [oven-sh/bun](https://github.com/oven-sh/bun) ![last commit](https://img.shields.io/github/last-commit/oven-sh/bun) ![stars](https://img.shields.io/github/stars/oven-sh/bun?style=social) — Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one
+- [php/php-src](https://github.com/php/php-src) ![last commit](https://img.shields.io/github/last-commit/php/php-src) ![stars](https://img.shields.io/github/stars/php/php-src?style=social) — The PHP Interpreter
+- [pnpm/pnpm](https://github.com/pnpm/pnpm) ![last commit](https://img.shields.io/github/last-commit/pnpm/pnpm) ![stars](https://img.shields.io/github/stars/pnpm/pnpm?style=social) — Fast, disk space efficient package manager
+- [py-pdf/pdfly](https://github.com/py-pdf/pdfly) ![last commit](https://img.shields.io/github/last-commit/py-pdf/pdfly) ![stars](https://img.shields.io/github/stars/py-pdf/pdfly?style=social) — CLI tool to extract (meta)data from PDF and manipulate PDF files
+- [qpdf/qpdf](https://github.com/qpdf/qpdf) ![last commit](https://img.shields.io/github/last-commit/qpdf/qpdf) ![stars](https://img.shields.io/github/stars/qpdf/qpdf?style=social) — qpdf: A content-preserving PDF document transformer
+- [tabulapdf/tabula](https://github.com/tabulapdf/tabula) ![last commit](https://img.shields.io/github/last-commit/tabulapdf/tabula) ![stars](https://img.shields.io/github/stars/tabulapdf/tabula?style=social) — Tabula is a tool for liberating data tables trapped inside PDF files
+- [wikimedia/mediawiki](https://github.com/wikimedia/mediawiki) ![last commit](https://img.shields.io/github/last-commit/wikimedia/mediawiki) ![stars](https://img.shields.io/github/stars/wikimedia/mediawiki?style=social) — 🌻 The collaborative editing software that runs Wikipedia. Mirror from https://gerrit.wikimedia.org/g/mediawiki/core. See https://mediawiki.org/wiki/Developer_access for contributing.
+- [zaro/pdf-metadata-editor](https://github.com/zaro/pdf-metadata-editor) ![last commit](https://img.shields.io/github/last-commit/zaro/pdf-metadata-editor) ![stars](https://img.shields.io/github/stars/zaro/pdf-metadata-editor?style=social) — An advanced GUI/CLI editor for PDF Metadata
+
+</details>
 
 ## Media & Spotify
 
@@ -438,14 +469,13 @@ _No starred repos (or `GITEA_TOKEN` not configured)._
 ## Chat & Social
 
 <details>
-<summary>19 items</summary>
+<summary>18 items</summary>
 
 - [8go/matrix-commander-rs](https://github.com/8go/matrix-commander-rs) ![last commit](https://img.shields.io/github/last-commit/8go/matrix-commander-rs) ![stars](https://img.shields.io/github/stars/8go/matrix-commander-rs?style=social) — simple but convenient CLI-based Matrix client app for sending and receiving (in Rust)
 - [ayn2op/discordo](https://github.com/ayn2op/discordo) ![last commit](https://img.shields.io/github/last-commit/ayn2op/discordo) ![stars](https://img.shields.io/github/stars/ayn2op/discordo?style=social) — A lightweight, secure, and feature-rich Discord terminal (TUI) client.
 - [d99kris/nchat](https://github.com/d99kris/nchat) ![last commit](https://img.shields.io/github/last-commit/d99kris/nchat) ![stars](https://img.shields.io/github/stars/d99kris/nchat?style=social) — Terminal-based messaging client for Linux and macOS with Telegram, WhatsApp and Signal support
 - [FedericoBruzzone/tgt](https://github.com/FedericoBruzzone/tgt) ![last commit](https://img.shields.io/github/last-commit/FedericoBruzzone/tgt) ![stars](https://img.shields.io/github/stars/FedericoBruzzone/tgt?style=social) — TUI for Telegram written in Rust 🦀
 - [gomuks/gomuks](https://github.com/gomuks/gomuks) ![last commit](https://img.shields.io/github/last-commit/gomuks/gomuks) ![stars](https://img.shields.io/github/stars/gomuks/gomuks?style=social) — A Matrix client written in Go.
-- [jtieri/nanashi](https://github.com/jtieri/nanashi) ![last commit](https://img.shields.io/github/last-commit/jtieri/nanashi) ![stars](https://img.shields.io/github/stars/jtieri/nanashi?style=social) — Browse 4chan from your terminal. A keyboard-driven imageboard client (rebuild in progress).
 - [mattn/bsky](https://github.com/mattn/bsky) ![last commit](https://img.shields.io/github/last-commit/mattn/bsky) ![stars](https://img.shields.io/github/stars/mattn/bsky?style=social) — A cli application for bluesky social
 - [mpiorowski/late-sh](https://github.com/mpiorowski/late-sh) ![last commit](https://img.shields.io/github/last-commit/mpiorowski/late-sh) ![stars](https://img.shields.io/github/stars/mpiorowski/late-sh?style=social) — A cozy terminal clubhouse for computer people. Lofi, games, chat, artboard, and tech news, all via SSH.
 - [openclaw/discrawl](https://github.com/openclaw/discrawl) ![last commit](https://img.shields.io/github/last-commit/openclaw/discrawl) ![stars](https://img.shields.io/github/stars/openclaw/discrawl?style=social) — cli for Discord with sqlite backend
@@ -491,36 +521,6 @@ _No starred repos (or `GITEA_TOKEN` not configured)._
 - [webstonehq/tuxedo](https://github.com/webstonehq/tuxedo) ![last commit](https://img.shields.io/github/last-commit/webstonehq/tuxedo) ![stars](https://img.shields.io/github/stars/webstonehq/tuxedo?style=social) — A fast, keyboard-driven terminal UI for todo.txt.
 - [zk-org/zk](https://github.com/zk-org/zk) ![last commit](https://img.shields.io/github/last-commit/zk-org/zk) ![stars](https://img.shields.io/github/stars/zk-org/zk?style=social) — A plain text note-taking assistant
 - [zk-org/zk-nvim](https://github.com/zk-org/zk-nvim) ![last commit](https://img.shields.io/github/last-commit/zk-org/zk-nvim) ![stars](https://img.shields.io/github/stars/zk-org/zk-nvim?style=social) — Neovim plugin for zk
-
-</details>
-
-## Web Dev, Docs & Design
-
-<details>
-<summary>22 items</summary>
-
-- [asciidoctor/asciidoctor](https://github.com/asciidoctor/asciidoctor) ![last commit](https://img.shields.io/github/last-commit/asciidoctor/asciidoctor) ![stars](https://img.shields.io/github/stars/asciidoctor/asciidoctor?style=social) — :gem: A fast, open source text processor and publishing toolchain, written in Ruby, for converting AsciiDoc content to HTML 5, DocBook 5, and other formats.
-- [bastienlc/pdf-watermark](https://github.com/bastienlc/pdf-watermark) ![last commit](https://img.shields.io/github/last-commit/bastienlc/pdf-watermark) ![stars](https://img.shields.io/github/stars/bastienlc/pdf-watermark?style=social) — A python CLI tool to add watermarks to a PDF
-- [denoland/deno](https://github.com/denoland/deno) ![last commit](https://img.shields.io/github/last-commit/denoland/deno) ![stars](https://img.shields.io/github/stars/denoland/deno?style=social) — A modern runtime for JavaScript and TypeScript.
-- [github/markup](https://github.com/github/markup) ![last commit](https://img.shields.io/github/last-commit/github/markup) ![stars](https://img.shields.io/github/stars/github/markup?style=social) — Determines which markup library to use to render a content file (e.g. README) on GitHub
-- [GoogleChrome/lighthouse](https://github.com/GoogleChrome/lighthouse) ![last commit](https://img.shields.io/github/last-commit/GoogleChrome/lighthouse) ![stars](https://img.shields.io/github/stars/GoogleChrome/lighthouse?style=social) — Automated auditing, performance metrics, and best practices for the web.
-- [hakimel/reveal.js](https://github.com/hakimel/reveal.js) ![last commit](https://img.shields.io/github/last-commit/hakimel/reveal.js) ![stars](https://img.shields.io/github/stars/hakimel/reveal.js?style=social) — The HTML Presentation Framework
-- [jgm/pandoc](https://github.com/jgm/pandoc) ![last commit](https://img.shields.io/github/last-commit/jgm/pandoc) ![stars](https://img.shields.io/github/stars/jgm/pandoc?style=social) — Universal markup converter
-- [Leonxlnx/lumenshaders](https://github.com/Leonxlnx/lumenshaders) ![last commit](https://img.shields.io/github/last-commit/Leonxlnx/lumenshaders) ![stars](https://img.shields.io/github/stars/Leonxlnx/lumenshaders?style=social) — LUMEN, a generative shader studio. 9 WebGL2 art modes plus synth style blending, perfect-loop animation, gradient sets, share codes and PNG/WebM/GIF export. Zero dependencies.
-- [mermaid-js/mermaid-cli](https://github.com/mermaid-js/mermaid-cli) ![last commit](https://img.shields.io/github/last-commit/mermaid-js/mermaid-cli) ![stars](https://img.shields.io/github/stars/mermaid-js/mermaid-cli?style=social) — Command line tool for the Mermaid library
-- [microsoft/playwright](https://github.com/microsoft/playwright) ![last commit](https://img.shields.io/github/last-commit/microsoft/playwright) ![stars](https://img.shields.io/github/stars/microsoft/playwright?style=social) — Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.
-- [microsoft/TypeScript](https://github.com/microsoft/TypeScript) ![last commit](https://img.shields.io/github/last-commit/microsoft/TypeScript) ![stars](https://img.shields.io/github/stars/microsoft/TypeScript?style=social) — TypeScript is a superset of JavaScript that compiles to clean JavaScript output.
-- [moderncv/moderncv](https://github.com/moderncv/moderncv) ![last commit](https://img.shields.io/github/last-commit/moderncv/moderncv) ![stars](https://img.shields.io/github/stars/moderncv/moderncv?style=social) — A modern curriculum vitae class for LaTeX
-- [myollie/img2pdf](https://github.com/myollie/img2pdf) ![last commit](https://img.shields.io/github/last-commit/myollie/img2pdf) ![stars](https://img.shields.io/github/stars/myollie/img2pdf?style=social) — losslessly convert images to pdf
-- [nodejs/node](https://github.com/nodejs/node) ![last commit](https://img.shields.io/github/last-commit/nodejs/node) ![stars](https://img.shields.io/github/stars/nodejs/node?style=social) — Node.js JavaScript runtime ✨🐢🚀✨
-- [oven-sh/bun](https://github.com/oven-sh/bun) ![last commit](https://img.shields.io/github/last-commit/oven-sh/bun) ![stars](https://img.shields.io/github/stars/oven-sh/bun?style=social) — Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one
-- [php/php-src](https://github.com/php/php-src) ![last commit](https://img.shields.io/github/last-commit/php/php-src) ![stars](https://img.shields.io/github/stars/php/php-src?style=social) — The PHP Interpreter
-- [pnpm/pnpm](https://github.com/pnpm/pnpm) ![last commit](https://img.shields.io/github/last-commit/pnpm/pnpm) ![stars](https://img.shields.io/github/stars/pnpm/pnpm?style=social) — Fast, disk space efficient package manager
-- [py-pdf/pdfly](https://github.com/py-pdf/pdfly) ![last commit](https://img.shields.io/github/last-commit/py-pdf/pdfly) ![stars](https://img.shields.io/github/stars/py-pdf/pdfly?style=social) — CLI tool to extract (meta)data from PDF and manipulate PDF files
-- [qpdf/qpdf](https://github.com/qpdf/qpdf) ![last commit](https://img.shields.io/github/last-commit/qpdf/qpdf) ![stars](https://img.shields.io/github/stars/qpdf/qpdf?style=social) — qpdf: A content-preserving PDF document transformer
-- [tabulapdf/tabula](https://github.com/tabulapdf/tabula) ![last commit](https://img.shields.io/github/last-commit/tabulapdf/tabula) ![stars](https://img.shields.io/github/stars/tabulapdf/tabula?style=social) — Tabula is a tool for liberating data tables trapped inside PDF files
-- [wikimedia/mediawiki](https://github.com/wikimedia/mediawiki) ![last commit](https://img.shields.io/github/last-commit/wikimedia/mediawiki) ![stars](https://img.shields.io/github/stars/wikimedia/mediawiki?style=social) — 🌻 The collaborative editing software that runs Wikipedia. Mirror from https://gerrit.wikimedia.org/g/mediawiki/core. See https://mediawiki.org/wiki/Developer_access for contributing.
-- [zaro/pdf-metadata-editor](https://github.com/zaro/pdf-metadata-editor) ![last commit](https://img.shields.io/github/last-commit/zaro/pdf-metadata-editor) ![stars](https://img.shields.io/github/stars/zaro/pdf-metadata-editor?style=social) — An advanced GUI/CLI editor for PDF Metadata
 
 </details>
 
@@ -1439,8 +1439,8 @@ _No starred repos (or `GITEA_TOKEN` not configured)._
 - [emacs-evil/evil](https://github.com/emacs-evil/evil) ![last commit](https://img.shields.io/github/last-commit/emacs-evil/evil) ![stars](https://img.shields.io/github/stars/emacs-evil/evil?style=social) — The extensible vi layer for Emacs.
 - [emacs-lsp/lsp-mode](https://github.com/emacs-lsp/lsp-mode) ![last commit](https://img.shields.io/github/last-commit/emacs-lsp/lsp-mode) ![stars](https://img.shields.io/github/stars/emacs-lsp/lsp-mode?style=social) — Emacs client/library for the Language Server Protocol
 - [emacs-mirror/emacs](https://github.com/emacs-mirror/emacs) ![last commit](https://img.shields.io/github/last-commit/emacs-mirror/emacs) ![stars](https://img.shields.io/github/stars/emacs-mirror/emacs?style=social) — Mirror of GNU Emacs
-- [emacs-straight/minimap](https://github.com/emacs-straight/minimap) ![last commit](https://img.shields.io/github/last-commit/emacs-straight/minimap) ![stars](https://img.shields.io/github/stars/emacs-straight/minimap?style=social) — Mirror of the minimap package from GNU ELPA, current as of 2026-12-22
-- [emacs-straight/org-mode](https://github.com/emacs-straight/org-mode) ![last commit](https://img.shields.io/github/last-commit/emacs-straight/org-mode) ![stars](https://img.shields.io/github/stars/emacs-straight/org-mode?style=social) — Mirror of org-mode from Savannah, current as of 2026-12-22
+- [emacs-straight/minimap](https://github.com/emacs-straight/minimap) ![last commit](https://img.shields.io/github/last-commit/emacs-straight/minimap) ![stars](https://img.shields.io/github/stars/emacs-straight/minimap?style=social) — Mirror of the minimap package from GNU ELPA, current as of 2026-12-23
+- [emacs-straight/org-mode](https://github.com/emacs-straight/org-mode) ![last commit](https://img.shields.io/github/last-commit/emacs-straight/org-mode) ![stars](https://img.shields.io/github/stars/emacs-straight/org-mode?style=social) — Mirror of org-mode from Savannah, current as of 2026-12-23
 - [emacs-tw/awesome-emacs](https://github.com/emacs-tw/awesome-emacs) ![last commit](https://img.shields.io/github/last-commit/emacs-tw/awesome-emacs) ![stars](https://img.shields.io/github/stars/emacs-tw/awesome-emacs?style=social) — A community driven list of useful Emacs packages, libraries and other items.
 - [emacsmirror/emacs](https://github.com/emacsmirror/emacs) ![last commit](https://img.shields.io/github/last-commit/emacsmirror/emacs) ![stars](https://img.shields.io/github/stars/emacsmirror/emacs?style=social) — GNU Emacs mirror
 - [emacsmirror/gnu_elpa](https://github.com/emacsmirror/gnu_elpa) ![last commit](https://img.shields.io/github/last-commit/emacsmirror/gnu_elpa) ![stars](https://img.shields.io/github/stars/emacsmirror/gnu_elpa?style=social) — GNU ELPA mirror, updated hourly

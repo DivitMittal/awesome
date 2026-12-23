@@ -1,6 +1,129 @@
 {
   "lists": [
     {
+      "name": "Web Dev, Docs & Design",
+      "slug": "web-dev-docs-design",
+      "description": "Web frameworks, static sites, documentation tooling and design.",
+      "url": "https://github.com/stars/DivitMittal/lists/web-dev-docs-design",
+      "repos": [
+        {
+          "name": "asciidoctor/asciidoctor",
+          "url": "https://github.com/asciidoctor/asciidoctor",
+          "description": ":gem: A fast, open source text processor and publishing toolchain, written in Ruby, for converting AsciiDoc content to HTML 5, DocBook 5, and other formats."
+        },
+        {
+          "name": "bastienlc/pdf-watermark",
+          "url": "https://github.com/bastienlc/pdf-watermark",
+          "description": "A python CLI tool to add watermarks to a PDF"
+        },
+        {
+          "name": "denoland/deno",
+          "url": "https://github.com/denoland/deno",
+          "description": "A modern runtime for JavaScript and TypeScript."
+        },
+        {
+          "name": "getzola/zola",
+          "url": "https://github.com/getzola/zola",
+          "description": "A fast static site generator in a single binary with everything built-in. https://www.getzola.org"
+        },
+        {
+          "name": "github/markup",
+          "url": "https://github.com/github/markup",
+          "description": "Determines which markup library to use to render a content file (e.g. README) on GitHub"
+        },
+        {
+          "name": "GoogleChrome/lighthouse",
+          "url": "https://github.com/GoogleChrome/lighthouse",
+          "description": "Automated auditing, performance metrics, and best practices for the web."
+        },
+        {
+          "name": "hakimel/reveal.js",
+          "url": "https://github.com/hakimel/reveal.js",
+          "description": "The HTML Presentation Framework"
+        },
+        {
+          "name": "jgm/pandoc",
+          "url": "https://github.com/jgm/pandoc",
+          "description": "Universal markup converter"
+        },
+        {
+          "name": "Leonxlnx/lumenshaders",
+          "url": "https://github.com/Leonxlnx/lumenshaders",
+          "description": "LUMEN, a generative shader studio. 9 WebGL2 art modes plus synth style blending, perfect-loop animation, gradient sets, share codes and PNG/WebM/GIF export. Zero dependencies."
+        },
+        {
+          "name": "mermaid-js/mermaid-cli",
+          "url": "https://github.com/mermaid-js/mermaid-cli",
+          "description": "Command line tool for the Mermaid library"
+        },
+        {
+          "name": "microsoft/playwright",
+          "url": "https://github.com/microsoft/playwright",
+          "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API."
+        },
+        {
+          "name": "microsoft/TypeScript",
+          "url": "https://github.com/microsoft/TypeScript",
+          "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output."
+        },
+        {
+          "name": "moderncv/moderncv",
+          "url": "https://github.com/moderncv/moderncv",
+          "description": "A modern curriculum vitae class for LaTeX"
+        },
+        {
+          "name": "myollie/img2pdf",
+          "url": "https://github.com/myollie/img2pdf",
+          "description": "losslessly convert images to pdf"
+        },
+        {
+          "name": "nodejs/node",
+          "url": "https://github.com/nodejs/node",
+          "description": "Node.js JavaScript runtime ✨🐢🚀✨"
+        },
+        {
+          "name": "oven-sh/bun",
+          "url": "https://github.com/oven-sh/bun",
+          "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one"
+        },
+        {
+          "name": "php/php-src",
+          "url": "https://github.com/php/php-src",
+          "description": "The PHP Interpreter"
+        },
+        {
+          "name": "pnpm/pnpm",
+          "url": "https://github.com/pnpm/pnpm",
+          "description": "Fast, disk space efficient package manager"
+        },
+        {
+          "name": "py-pdf/pdfly",
+          "url": "https://github.com/py-pdf/pdfly",
+          "description": "CLI tool to extract (meta)data from PDF and manipulate PDF files"
+        },
+        {
+          "name": "qpdf/qpdf",
+          "url": "https://github.com/qpdf/qpdf",
+          "description": "qpdf: A content-preserving PDF document transformer"
+        },
+        {
+          "name": "tabulapdf/tabula",
+          "url": "https://github.com/tabulapdf/tabula",
+          "description": "Tabula is a tool for liberating data tables trapped inside PDF files"
+        },
+        {
+          "name": "wikimedia/mediawiki",
+          "url": "https://github.com/wikimedia/mediawiki",
+          "description": "🌻 The collaborative editing software that runs Wikipedia. Mirror from https://gerrit.wikimedia.org/g/mediawiki/core. See https://mediawiki.org/wiki/Developer_access for contributing."
+        },
+        {
+          "name": "zaro/pdf-metadata-editor",
+          "url": "https://github.com/zaro/pdf-metadata-editor",
+          "description": "An advanced GUI/CLI editor for PDF Metadata"
+        }
+      ]
+    },
+    {
       "name": "Media & Spotify",
       "slug": "media-spotify",
       "description": "Spotify mods, media players, video and image tools.",
@@ -1430,11 +1553,6 @@
           "description": "A Matrix client written in Go."
         },
         {
-          "name": "jtieri/nanashi",
-          "url": "https://github.com/jtieri/nanashi",
-          "description": "Browse 4chan from your terminal. A keyboard-driven imageboard client (rebuild in progress)."
-        },
-        {
           "name": "mattn/bsky",
           "url": "https://github.com/mattn/bsky",
           "description": "A cli application for bluesky social"
@@ -1626,124 +1744,6 @@
           "name": "zk-org/zk-nvim",
           "url": "https://github.com/zk-org/zk-nvim",
           "description": "Neovim plugin for zk"
-        }
-      ]
-    },
-    {
-      "name": "Web Dev, Docs & Design",
-      "slug": "web-dev-docs-design",
-      "description": "Web frameworks, static sites, documentation tooling and design.",
-      "url": "https://github.com/stars/DivitMittal/lists/web-dev-docs-design",
-      "repos": [
-        {
-          "name": "asciidoctor/asciidoctor",
-          "url": "https://github.com/asciidoctor/asciidoctor",
-          "description": ":gem: A fast, open source text processor and publishing toolchain, written in Ruby, for converting AsciiDoc content to HTML 5, DocBook 5, and other formats."
-        },
-        {
-          "name": "bastienlc/pdf-watermark",
-          "url": "https://github.com/bastienlc/pdf-watermark",
-          "description": "A python CLI tool to add watermarks to a PDF"
-        },
-        {
-          "name": "denoland/deno",
-          "url": "https://github.com/denoland/deno",
-          "description": "A modern runtime for JavaScript and TypeScript."
-        },
-        {
-          "name": "github/markup",
-          "url": "https://github.com/github/markup",
-          "description": "Determines which markup library to use to render a content file (e.g. README) on GitHub"
-        },
-        {
-          "name": "GoogleChrome/lighthouse",
-          "url": "https://github.com/GoogleChrome/lighthouse",
-          "description": "Automated auditing, performance metrics, and best practices for the web."
-        },
-        {
-          "name": "hakimel/reveal.js",
-          "url": "https://github.com/hakimel/reveal.js",
-          "description": "The HTML Presentation Framework"
-        },
-        {
-          "name": "jgm/pandoc",
-          "url": "https://github.com/jgm/pandoc",
-          "description": "Universal markup converter"
-        },
-        {
-          "name": "Leonxlnx/lumenshaders",
-          "url": "https://github.com/Leonxlnx/lumenshaders",
-          "description": "LUMEN, a generative shader studio. 9 WebGL2 art modes plus synth style blending, perfect-loop animation, gradient sets, share codes and PNG/WebM/GIF export. Zero dependencies."
-        },
-        {
-          "name": "mermaid-js/mermaid-cli",
-          "url": "https://github.com/mermaid-js/mermaid-cli",
-          "description": "Command line tool for the Mermaid library"
-        },
-        {
-          "name": "microsoft/playwright",
-          "url": "https://github.com/microsoft/playwright",
-          "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API."
-        },
-        {
-          "name": "microsoft/TypeScript",
-          "url": "https://github.com/microsoft/TypeScript",
-          "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output."
-        },
-        {
-          "name": "moderncv/moderncv",
-          "url": "https://github.com/moderncv/moderncv",
-          "description": "A modern curriculum vitae class for LaTeX"
-        },
-        {
-          "name": "myollie/img2pdf",
-          "url": "https://github.com/myollie/img2pdf",
-          "description": "losslessly convert images to pdf"
-        },
-        {
-          "name": "nodejs/node",
-          "url": "https://github.com/nodejs/node",
-          "description": "Node.js JavaScript runtime ✨🐢🚀✨"
-        },
-        {
-          "name": "oven-sh/bun",
-          "url": "https://github.com/oven-sh/bun",
-          "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one"
-        },
-        {
-          "name": "php/php-src",
-          "url": "https://github.com/php/php-src",
-          "description": "The PHP Interpreter"
-        },
-        {
-          "name": "pnpm/pnpm",
-          "url": "https://github.com/pnpm/pnpm",
-          "description": "Fast, disk space efficient package manager"
-        },
-        {
-          "name": "py-pdf/pdfly",
-          "url": "https://github.com/py-pdf/pdfly",
-          "description": "CLI tool to extract (meta)data from PDF and manipulate PDF files"
-        },
-        {
-          "name": "qpdf/qpdf",
-          "url": "https://github.com/qpdf/qpdf",
-          "description": "qpdf: A content-preserving PDF document transformer"
-        },
-        {
-          "name": "tabulapdf/tabula",
-          "url": "https://github.com/tabulapdf/tabula",
-          "description": "Tabula is a tool for liberating data tables trapped inside PDF files"
-        },
-        {
-          "name": "wikimedia/mediawiki",
-          "url": "https://github.com/wikimedia/mediawiki",
-          "description": "🌻 The collaborative editing software that runs Wikipedia. Mirror from https://gerrit.wikimedia.org/g/mediawiki/core. See https://mediawiki.org/wiki/Developer_access for contributing."
-        },
-        {
-          "name": "zaro/pdf-metadata-editor",
-          "url": "https://github.com/zaro/pdf-metadata-editor",
-          "description": "An advanced GUI/CLI editor for PDF Metadata"
         }
       ]
     },
@@ -5762,12 +5762,12 @@
         {
           "name": "emacs-straight/minimap",
           "url": "https://github.com/emacs-straight/minimap",
-          "description": "Mirror of the minimap package from GNU ELPA, current as of 2026-12-22"
+          "description": "Mirror of the minimap package from GNU ELPA, current as of 2026-12-23"
         },
         {
           "name": "emacs-straight/org-mode",
           "url": "https://github.com/emacs-straight/org-mode",
-          "description": "Mirror of org-mode from Savannah, current as of 2026-12-22"
+          "description": "Mirror of org-mode from Savannah, current as of 2026-12-23"
         },
         {
           "name": "emacs-tw/awesome-emacs",
