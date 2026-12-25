@@ -1,9 +1,8 @@
 <h1 align='center'>Awesome List</h1>
 <div align='center'>
     <img width=250 height=250 title='Awesome Logo' src='https://raw.githubusercontent.com/sindresorhus/awesome/refs/heads/main/media/logo.svg' alt="Awesome list's official logo"/>
-    <p><a href='https://github.com/DivitMittal/'>@DivitMittal</a>'s FLOSS (Free/Libre open-source software) awesome list.</p>
-    <p>GitHub, Codeberg, Gitea &amp; GitLab sections are auto-generated twice weekly by <a href='./scripts/update_stars.py'><code>nix run .#update-stars</code></a>. sourcehut content is sourced from <a href='./srht.md'><code>srht.md</code></a>.</p>
-    <p>GitHub star lists are declared in <a href='./lists.toml'><code>lists.toml</code></a> and synced with <code>nix run .#reconcile-lists</code>; a machine-readable copy lives in <a href='./stars.json'><code>stars.json</code></a>.</p>
+    <p><a href='https://github.com/DivitMittal/'>@DivitMittal</a>'s free and open-source software index, federated across GitHub, GitLab, Codeberg, Gitea and sourcehut.</p>
+    <p>Taxonomy is declarative: GitHub star lists converge on <a href='./lists.toml'><code>lists.toml</code></a> through a plan and apply reconciler. The index is regenerated twice weekly, with a <a href='./stars.json'>machine-readable projection</a>.</p>
     <div align='center'>
         <a href='https://github.com/DivitMittal/awesome'>
             <img src='https://img.shields.io/github/repo-size/DivitMittal/awesome?style=for-the-badge&logo=github' alt='repo-size'/>
