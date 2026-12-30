@@ -1,6 +1,1288 @@
 {
   "lists": [
     {
+      "name": "Web Browsers",
+      "slug": "web-browsers",
+      "description": "Browsers, browser extensions and userscripts.",
+      "url": "https://github.com/stars/DivitMittal/lists/web-browsers",
+      "repos": [
+        {
+          "name": "ajayyy/SponsorBlock",
+          "url": "https://github.com/ajayyy/SponsorBlock",
+          "description": "Skip YouTube video sponsors (browser extension)"
+        },
+        {
+          "name": "Alex313031/Mercury",
+          "url": "https://github.com/Alex313031/Mercury",
+          "description": "Firefox fork with compiler optimizations and patches from Librewolf, Waterfox, and GNU IceCat."
+        },
+        {
+          "name": "atlas-engineer/nyxt",
+          "url": "https://github.com/atlas-engineer/nyxt",
+          "description": "Nyxt - the hacker's browser."
+        },
+        {
+          "name": "browsh-org/browsh",
+          "url": "https://github.com/browsh-org/browsh",
+          "description": "A fully-modern text-based browser, rendering to TTY and browsers"
+        },
+        {
+          "name": "cavi-au/Consent-O-Matic",
+          "url": "https://github.com/cavi-au/Consent-O-Matic",
+          "description": "Browser extension that automatically fills out cookie popups based on your preferences"
+        },
+        {
+          "name": "chromium/chromium",
+          "url": "https://github.com/chromium/chromium",
+          "description": "The official GitHub mirror of the Chromium source"
+        },
+        {
+          "name": "darkreader/darkreader",
+          "url": "https://github.com/darkreader/darkreader",
+          "description": "Dark Reader Chrome and Firefox extension"
+        },
+        {
+          "name": "dessant/search-by-image",
+          "url": "https://github.com/dessant/search-by-image",
+          "description": "Browser extension for reverse image search, available for Chrome, Edge and Safari"
+        },
+        {
+          "name": "filips123/PWAsForFirefox",
+          "url": "https://github.com/filips123/PWAsForFirefox",
+          "description": "A tool to install, manage and use Progressive Web Apps (PWAs) in Mozilla Firefox"
+        },
+        {
+          "name": "Floorp-Projects/Floorp",
+          "url": "https://github.com/Floorp-Projects/Floorp",
+          "description": "All of source code of Floorp 12, the most Advanced and Fastest Firefox derivative 🦊"
+        },
+        {
+          "name": "gdh1995/vimium-c",
+          "url": "https://github.com/gdh1995/vimium-c",
+          "description": "A keyboard shortcut browser extension for keyboard-based navigation and tab operations with an advanced omnibar"
+        },
+        {
+          "name": "ghostery/ghostery-extension",
+          "url": "https://github.com/ghostery/ghostery-extension",
+          "description": "Ghostery Browser Extension for Firefox, Chrome, Opera, Edge and Safari"
+        },
+        {
+          "name": "gorhill/uBlock",
+          "url": "https://github.com/gorhill/uBlock",
+          "description": "uBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean."
+        },
+        {
+          "name": "greasemonkey/greasemonkey",
+          "url": "https://github.com/greasemonkey/greasemonkey",
+          "description": "Greasemonkey is a user script manager for Firefox."
+        },
+        {
+          "name": "Haojen/vimkey",
+          "url": "https://github.com/Haojen/vimkey",
+          "description": "⌨️ A browser extension, use the keyboard control browsers jumps, scrolling, switching tabs and more. support Safari, Chrome, andEdge"
+        },
+        {
+          "name": "ImDarkTom/ChatGPT-Search",
+          "url": "https://github.com/ImDarkTom/ChatGPT-Search",
+          "description": "Allows adding ChatGPT as a search engine in Firefox."
+        },
+        {
+          "name": "kkapsner/CanvasBlocker",
+          "url": "https://github.com/kkapsner/CanvasBlocker",
+          "description": "A Firefox extension to protect from being fingerprinted."
+        },
+        {
+          "name": "LadybirdBrowser/ladybird",
+          "url": "https://github.com/LadybirdBrowser/ladybird",
+          "description": "Truly independent web browser"
+        },
+        {
+          "name": "lightpanda-io/browser",
+          "url": "https://github.com/lightpanda-io/browser",
+          "description": "Lightpanda: the headless browser designed for AI and automation"
+        },
+        {
+          "name": "luk3yx/duckduckbang",
+          "url": "https://github.com/luk3yx/duckduckbang",
+          "description": "The DuckDuckBang! Firefox add-on."
+        },
+        {
+          "name": "lunu-bounir/allow-right-click",
+          "url": "https://github.com/lunu-bounir/allow-right-click",
+          "description": "A browser extension to release right-click context menu blockage"
+        },
+        {
+          "name": "mbnuqw/sidebery",
+          "url": "https://github.com/mbnuqw/sidebery",
+          "description": "Firefox extension for managing tabs and bookmarks in sidebar."
+        },
+        {
+          "name": "Moustachauve/cookie-editor",
+          "url": "https://github.com/Moustachauve/cookie-editor",
+          "description": "A powerful browser extension to create, edit and delete cookies"
+        },
+        {
+          "name": "mozilla-firefox/firefox",
+          "url": "https://github.com/mozilla-firefox/firefox",
+          "description": "The official repository of Mozilla's Firefox web browser."
+        },
+        {
+          "name": "MrOtherGuy/firefox-csshacks",
+          "url": "https://github.com/MrOtherGuy/firefox-csshacks",
+          "description": "Collection of userstyles affecting the browser"
+        },
+        {
+          "name": "MrOtherGuy/fx-autoconfig",
+          "url": "https://github.com/MrOtherGuy/fx-autoconfig",
+          "description": "Load custom javascript in browser context"
+        },
+        {
+          "name": "notion-enhancer/notion-enhancer",
+          "url": "https://github.com/notion-enhancer/notion-enhancer",
+          "description": "An enhancer/customiser for the all-in-one productivity workspace Notion"
+        },
+        {
+          "name": "OhMyGuus/I-Still-Dont-Care-About-Cookies",
+          "url": "https://github.com/OhMyGuus/I-Still-Dont-Care-About-Cookies",
+          "description": "Debloated fork of the extension \"I don't care about cookies\""
+        },
+        {
+          "name": "openstyles/stylus",
+          "url": "https://github.com/openstyles/stylus",
+          "description": "Stylus - Userstyles Manager"
+        },
+        {
+          "name": "philc/vimium",
+          "url": "https://github.com/philc/vimium",
+          "description": "The hacker's browser."
+        },
+        {
+          "name": "refined-github/refined-github",
+          "url": "https://github.com/refined-github/refined-github",
+          "description": ":octocat: Browser extension that simplifies the GitHub interface and adds useful features"
+        },
+        {
+          "name": "rkd77/elinks",
+          "url": "https://github.com/rkd77/elinks",
+          "description": "Fork of elinks"
+        },
+        {
+          "name": "ruffle-rs/ruffle",
+          "url": "https://github.com/ruffle-rs/ruffle",
+          "description": "A Flash Player emulator written in Rust"
+        },
+        {
+          "name": "Sainan/WebHID-for-Firefox",
+          "url": "https://github.com/Sainan/WebHID-for-Firefox",
+          "description": "A WebExtension & server that work together to provide WebHID APIs on Firefox."
+        },
+        {
+          "name": "sereneblue/chameleon",
+          "url": "https://github.com/sereneblue/chameleon",
+          "description": "WebExtension port of Random Agent Spoofer"
+        },
+        {
+          "name": "Tampermonkey/tampermonkey",
+          "url": "https://github.com/Tampermonkey/tampermonkey",
+          "description": "Tampermonkey is the most popular userscript manager, with over 10 million users. It's available for Chrome, Microsoft Edge, Safari, Opera Next, and Firefox."
+        },
+        {
+          "name": "televator-apps/vimari",
+          "url": "https://github.com/televator-apps/vimari",
+          "description": "Safari port of vimium"
+        },
+        {
+          "name": "tridactyl/tridactyl",
+          "url": "https://github.com/tridactyl/tridactyl",
+          "description": "A Vim-like interface for Firefox, inspired by Vimperator/Pentadactyl."
+        },
+        {
+          "name": "ungoogled-software/ungoogled-chromium",
+          "url": "https://github.com/ungoogled-software/ungoogled-chromium",
+          "description": "Google Chromium, sans integration with Google"
+        },
+        {
+          "name": "userstyles-world/userstyles.world",
+          "url": "https://github.com/userstyles-world/userstyles.world",
+          "description": "⭐ Website to browse and share UserCSS userstyles.  A modern replacement for UserStyles.org made by the userstyles community."
+        },
+        {
+          "name": "violentmonkey/violentmonkey",
+          "url": "https://github.com/violentmonkey/violentmonkey",
+          "description": "Violentmonkey provides userscripts support for browsers. It works on browsers with WebExtensions support."
+        },
+        {
+          "name": "xiaoxiaoflood/firefox-scripts",
+          "url": "https://github.com/xiaoxiaoflood/firefox-scripts",
+          "description": "userChromeJS / autoconfig.js and extensions"
+        },
+        {
+          "name": "yokoffing/Betterfox",
+          "url": "https://github.com/yokoffing/Betterfox",
+          "description": "Firefox user.js for optimal privacy and security. Your favorite browser, but better."
+        },
+        {
+          "name": "zen-browser/desktop",
+          "url": "https://github.com/zen-browser/desktop",
+          "description": "Welcome to a calmer internet"
+        },
+        {
+          "name": "zenbu-labs/terminal-browser",
+          "url": "https://github.com/zenbu-labs/terminal-browser",
+          "description": "A real browser inside your terminal"
+        }
+      ]
+    },
+    {
+      "name": "Git & GitHub",
+      "slug": "git-github",
+      "description": "Git, jj and GitHub tooling: clients, TUIs, hooks, actions and profile widgets.",
+      "url": "https://github.com/stars/DivitMittal/lists/git-github",
+      "repos": [
+        {
+          "name": "actions/checkout",
+          "url": "https://github.com/actions/checkout",
+          "description": "Action for checking out a repo"
+        },
+        {
+          "name": "actions/runner",
+          "url": "https://github.com/actions/runner",
+          "description": "The Runner for GitHub Actions :rocket:"
+        },
+        {
+          "name": "actions/runner-images",
+          "url": "https://github.com/actions/runner-images",
+          "description": "GitHub Actions runner images"
+        },
+        {
+          "name": "antonkomarev/github-profile-views-counter",
+          "url": "https://github.com/antonkomarev/github-profile-views-counter",
+          "description": "It counts how many times your GitHub profile has been viewed. Free cloud micro-service."
+        },
+        {
+          "name": "ashkulz/committers.top",
+          "url": "https://github.com/ashkulz/committers.top",
+          "description": "CLI tool which uses the GitHub GraphQL API to rank users according to number of contributions, and corresponding static website."
+        },
+        {
+          "name": "astral-sh/setup-uv",
+          "url": "https://github.com/astral-sh/setup-uv",
+          "description": "Set up your GitHub Actions workflow with a specific version of https://docs.astral.sh/uv/"
+        },
+        {
+          "name": "badges/shields",
+          "url": "https://github.com/badges/shields",
+          "description": "Concise, consistent, and legible badges in SVG and raster format"
+        },
+        {
+          "name": "cachix/cachix-action",
+          "url": "https://github.com/cachix/cachix-action",
+          "description": "Build software only once and put it in a global cache"
+        },
+        {
+          "name": "chmouel/lazyworktree",
+          "url": "https://github.com/chmouel/lazyworktree",
+          "description": "Easy Git worktree management CLI and TUI for the terminal."
+        },
+        {
+          "name": "cicirello/generate-sitemap",
+          "url": "https://github.com/cicirello/generate-sitemap",
+          "description": "Generate an XML sitemap for a GitHub Pages site using GitHub Actions"
+        },
+        {
+          "name": "cli/cli",
+          "url": "https://github.com/cli/cli",
+          "description": "GitHub’s official command line tool"
+        },
+        {
+          "name": "conventional-commits/conventionalcommits.org",
+          "url": "https://github.com/conventional-commits/conventionalcommits.org",
+          "description": "The conventional commits specification"
+        },
+        {
+          "name": "Cretezy/lazyjj",
+          "url": "https://github.com/Cretezy/lazyjj",
+          "description": "TUI for Jujutsu/jj"
+        },
+        {
+          "name": "dandavison/delta",
+          "url": "https://github.com/dandavison/delta",
+          "description": "An interface for git, diff, blame, grep/ripgrep, and local code review"
+        },
+        {
+          "name": "DenverCoder1/github-readme-streak-stats",
+          "url": "https://github.com/DenverCoder1/github-readme-streak-stats",
+          "description": "🔥 Stay motivated and show off your contribution streak! 🌟 Display your total contributions, current streak, and longest streak on your GitHub profile README"
+        },
+        {
+          "name": "DeterminateSystems/nix-installer-action",
+          "url": "https://github.com/DeterminateSystems/nix-installer-action",
+          "description": "The Github Action for the Determinate Nix Installer"
+        },
+        {
+          "name": "DeterminateSystems/update-flake-lock",
+          "url": "https://github.com/DeterminateSystems/update-flake-lock",
+          "description": "Automatically refresh your Nix Flakes."
+        },
+        {
+          "name": "DivitMittal/DivitMittal",
+          "url": "https://github.com/DivitMittal/DivitMittal",
+          "description": "GitHub profile README with SVG metrics, language and pinned-repository cards rendered hourly by GitHub Actions workflows that are generated from Nix"
+        },
+        {
+          "name": "DivitMittal/forge-tofu",
+          "url": "https://github.com/DivitMittal/forge-tofu",
+          "description": "Nix data compiled by terranix, reconciled by OpenTofu: repositories, branch protection and Actions environments across GitHub, GitLab, Codeberg, gitea.com and SourceHut, one Terragrunt unit per forge"
+        },
+        {
+          "name": "dlvhdr/gh-dash",
+          "url": "https://github.com/dlvhdr/gh-dash",
+          "description": "A rich terminal UI for GitHub that doesn't break your flow."
+        },
+        {
+          "name": "drknzz/GitHub-Achievements",
+          "url": "https://github.com/drknzz/GitHub-Achievements",
+          "description": "🔥 A Complete List of GitHub Profile Badges and Achievements 🔥"
+        },
+        {
+          "name": "elasticdog/transcrypt",
+          "url": "https://github.com/elasticdog/transcrypt",
+          "description": "transparently encrypt files within a git repository"
+        },
+        {
+          "name": "eli64s/readme-ai",
+          "url": "https://github.com/eli64s/readme-ai",
+          "description": "README file generator, powered by AI."
+        },
+        {
+          "name": "EvanLi/Github-Ranking",
+          "url": "https://github.com/EvanLi/Github-Ranking",
+          "description": ":star:Github Ranking:star: Github stars and forks ranking list. Github Top100 stars list of different languages. Automatically update daily. | Github仓库排名，每日自动更新"
+        },
+        {
+          "name": "FantasticFiasco/action-update-license-year",
+          "url": "https://github.com/FantasticFiasco/action-update-license-year",
+          "description": "GitHub Action that in a pull request updates the copyright year(s) in your license file."
+        },
+        {
+          "name": "gayanvoice/top-github-users",
+          "url": "https://github.com/gayanvoice/top-github-users",
+          "description": "Check your ranking in GitHub! Don't forget to star ⭐ this repository."
+        },
+        {
+          "name": "gennaro-tedesco/gh-f",
+          "url": "https://github.com/gennaro-tedesco/gh-f",
+          "description": "🔎 the ultimate compact fzf gh extension"
+        },
+        {
+          "name": "ghfetch/ghfetch",
+          "url": "https://github.com/ghfetch/ghfetch",
+          "description": "A nice way to display CLI Github user / repo / organization info inspired in neofetch"
+        },
+        {
+          "name": "git-lfs/git-lfs",
+          "url": "https://github.com/git-lfs/git-lfs",
+          "description": "Git extension for versioning large files"
+        },
+        {
+          "name": "git/git",
+          "url": "https://github.com/git/git",
+          "description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements."
+        },
+        {
+          "name": "github-linguist/linguist",
+          "url": "https://github.com/github-linguist/linguist",
+          "description": "Language Savant. If your repository's language is being reported incorrectly, send us a pull request!"
+        },
+        {
+          "name": "github/dmca",
+          "url": "https://github.com/github/dmca",
+          "description": "Repository with text of DMCA takedown notices as received. GitHub does not endorse or adopt any assertion contained in the following notices. Users identified in the notices are presumed innocent until proven guilty. Additional information about our DMCA policy can be found at"
+        },
+        {
+          "name": "github/docs",
+          "url": "https://github.com/github/docs",
+          "description": "The open-source repo for docs.github.com"
+        },
+        {
+          "name": "github/gh-skyline",
+          "url": "https://github.com/github/gh-skyline",
+          "description": "A GitHub CLI extension to generate a 3D model of your GitHub contribution history"
+        },
+        {
+          "name": "gitranks/gitranks-ui",
+          "url": "https://github.com/gitranks/gitranks-ui",
+          "description": "GitHub rankings, analytics and README badges for developers, repositories and organizations."
+        },
+        {
+          "name": "imgbot/Imgbot",
+          "url": "https://github.com/imgbot/Imgbot",
+          "description": "An Azure Function solution to crawl through all of your image files in GitHub and losslessly compress them. This will make the file size go down, but leave the dimensions and quality untouched. Once it's done, ImgBot will open a pull request for you to review and merge. help@imgbot.net"
+        },
+        {
+          "name": "integrations/terraform-provider-github",
+          "url": "https://github.com/integrations/terraform-provider-github",
+          "description": "Terraform GitHub provider"
+        },
+        {
+          "name": "j178/prek",
+          "url": "https://github.com/j178/prek",
+          "description": "⚡ A fast Git hook manager written in Rust, designed as a drop-in alternative to pre-commit, reimagined."
+        },
+        {
+          "name": "jesseduffield/lazygit",
+          "url": "https://github.com/jesseduffield/lazygit",
+          "description": "simple terminal UI for git commands"
+        },
+        {
+          "name": "jj-vcs/jj",
+          "url": "https://github.com/jj-vcs/jj",
+          "description": "A Git-compatible VCS that is both simple and powerful"
+        },
+        {
+          "name": "jnsahaj/lumen",
+          "url": "https://github.com/jnsahaj/lumen",
+          "description": "Beautiful git diff viewer, generate commits with AI, get summary of changes, all from the CLI"
+        },
+        {
+          "name": "jrnxf/gh-eco",
+          "url": "https://github.com/jrnxf/gh-eco",
+          "description": "🦎 gh cli extension to explore the ecosystem"
+        },
+        {
+          "name": "k0kubun/gitstar-ranking",
+          "url": "https://github.com/k0kubun/gitstar-ranking",
+          "description": "GitHub star ranking for users, organizations and repositories"
+        },
+        {
+          "name": "lowlighter/metrics",
+          "url": "https://github.com/lowlighter/metrics",
+          "description": "📊 An infographics generator with 30+ plugins and 300+ options to display stats about your GitHub account and render them as SVG, Markdown, PDF or JSON!"
+        },
+        {
+          "name": "lumbroso-commons/free-disk-space",
+          "url": "https://github.com/lumbroso-commons/free-disk-space",
+          "description": ":octocat:⚙️🗑️ A GitHub Action to free disk space on an Ubuntu runner."
+        },
+        {
+          "name": "material-extensions/material-icons-browser-extension",
+          "url": "https://github.com/material-extensions/material-icons-browser-extension",
+          "description": "Material Design icons for web browsers"
+        },
+        {
+          "name": "meiji163/gh-notify",
+          "url": "https://github.com/meiji163/gh-notify",
+          "description": "GitHub CLI extension to display GitHub notifications"
+        },
+        {
+          "name": "MintArchit/gh-contribs",
+          "url": "https://github.com/MintArchit/gh-contribs",
+          "description": "GitHub Contribution Graph CLI"
+        },
+        {
+          "name": "mshibanami/GitHubTrendingRSS",
+          "url": "https://github.com/mshibanami/GitHubTrendingRSS",
+          "description": "Unofficial RSS feed generator for GitHub Trending"
+        },
+        {
+          "name": "orangekame3/ghfetch",
+          "url": "https://github.com/orangekame3/ghfetch",
+          "description": ":octocat: ghfetch is a CLI tool to fetch GitHub user information and show like neofetch."
+        },
+        {
+          "name": "pre-commit/pre-commit",
+          "url": "https://github.com/pre-commit/pre-commit",
+          "description": "A framework for managing and maintaining multi-language pre-commit hooks."
+        },
+        {
+          "name": "Schweinepriester/github-profile-achievements",
+          "url": "https://github.com/Schweinepriester/github-profile-achievements",
+          "description": "A collection listing all Achievements available on the GitHub profile 🏆"
+        },
+        {
+          "name": "stats-organization/github-readme-stats",
+          "url": "https://github.com/stats-organization/github-readme-stats",
+          "description": ":zap: Dynamically generated stats for your github readmes"
+        },
+        {
+          "name": "stats-organization/github-readme-stats-action",
+          "url": "https://github.com/stats-organization/github-readme-stats-action",
+          "description": "GitHub Action to generate GitHub Readme Stats cards."
+        },
+        {
+          "name": "stats-organization/github-stats-extended",
+          "url": "https://github.com/stats-organization/github-stats-extended",
+          "description": "Dynamically generate GitHub stats for your READMEs."
+        },
+        {
+          "name": "vilmibm/gh-screensaver",
+          "url": "https://github.com/vilmibm/gh-screensaver",
+          "description": "full terminal animations"
+        },
+        {
+          "name": "webfactory/ssh-agent",
+          "url": "https://github.com/webfactory/ssh-agent",
+          "description": "GitHub Action to setup `ssh-agent` with a private key"
+        },
+        {
+          "name": "yetidevworks/drydock",
+          "url": "https://github.com/yetidevworks/drydock",
+          "description": "What's uncommitted, unpushed, and unreleased across every repo you own. A live TUI dashboard for a fleet of git repos."
+        },
+        {
+          "name": "yhype/yhype-feedback",
+          "url": "https://github.com/yhype/yhype-feedback",
+          "description": "Ÿ HŸPE Feedback"
+        },
+        {
+          "name": "yusukebe/gh-markdown-preview",
+          "url": "https://github.com/yusukebe/gh-markdown-preview",
+          "description": "GitHub CLI extension to preview Markdown looks like GitHub."
+        }
+      ]
+    },
+    {
+      "name": "macOS",
+      "slug": "macos",
+      "description": "macOS-only apps and utilities.",
+      "url": "https://github.com/stars/DivitMittal/lists/macos",
+      "repos": [
+        {
+          "name": "AFK-surf/xnulinux",
+          "url": "https://github.com/AFK-surf/xnulinux",
+          "description": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)"
+        },
+        {
+          "name": "ahmetb/Iris",
+          "url": "https://github.com/ahmetb/Iris",
+          "description": "Webcam mirror window for macOS"
+        },
+        {
+          "name": "alienator88/Pearcleaner",
+          "url": "https://github.com/alienator88/Pearcleaner",
+          "description": "A free, source-available and fair-code licensed mac app cleaner"
+        },
+        {
+          "name": "AppHouseKitchen/AlDente-Battery_Care_and_Monitoring",
+          "url": "https://github.com/AppHouseKitchen/AlDente-Battery_Care_and_Monitoring",
+          "description": "Menu bar Tool to set Charge Limits and Prolong Battery Lifespan"
+        },
+        {
+          "name": "apple-oss-distributions/xnu",
+          "url": "https://github.com/apple-oss-distributions/xnu",
+          "description": ""
+        },
+        {
+          "name": "apple/container",
+          "url": "https://github.com/apple/container",
+          "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon."
+        },
+        {
+          "name": "apple/containerization",
+          "url": "https://github.com/apple/containerization",
+          "description": "Containerization is a Swift package for running Linux containers on macOS."
+        },
+        {
+          "name": "apple/game-porting-toolkit",
+          "url": "https://github.com/apple/game-porting-toolkit",
+          "description": "Resources for porting games and engines to Apple platforms"
+        },
+        {
+          "name": "asmvik/skhd",
+          "url": "https://github.com/asmvik/skhd",
+          "description": "Simple hotkey daemon for macOS"
+        },
+        {
+          "name": "asmvik/yabai",
+          "url": "https://github.com/asmvik/yabai",
+          "description": "A tiling window manager for macOS based on binary space partitioning"
+        },
+        {
+          "name": "BlueM/cliclick",
+          "url": "https://github.com/BlueM/cliclick",
+          "description": "macOS CLI tool for emulating mouse and keyboard events"
+        },
+        {
+          "name": "christippett/raycast-export-explorer",
+          "url": "https://github.com/christippett/raycast-export-explorer",
+          "description": "Decrypt and view your Raycast notes + other exported data"
+        },
+        {
+          "name": "CodySchrank/gSwitch",
+          "url": "https://github.com/CodySchrank/gSwitch",
+          "description": "macOS menu bar app that allows control over the gpu on dual gpu macbooks"
+        },
+        {
+          "name": "consolelabs/hidden",
+          "url": "https://github.com/consolelabs/hidden",
+          "description": "An ultra-light MacOS utility that helps hide menu bar icons"
+        },
+        {
+          "name": "darrylmorley/whatcable",
+          "url": "https://github.com/darrylmorley/whatcable",
+          "description": "macOS menu bar app that tells you, in plain English, what each USB-C cable plugged into your Mac can actually do"
+        },
+        {
+          "name": "dbalatero/VimMode.spoon",
+          "url": "https://github.com/dbalatero/VimMode.spoon",
+          "description": "Adds vim keybindings to all OS X inputs"
+        },
+        {
+          "name": "DivitMittal/AudioResSwitcher-Launcher",
+          "url": "https://github.com/DivitMittal/AudioResSwitcher-Launcher",
+          "description": "Raycast and Vicinae extensions for macOS that enumerate and set CoreAudio physical stream formats (sample rate, bit depth, channels) through Swift helpers, with a Raycast menu bar format readout"
+        },
+        {
+          "name": "ejbills/DockDoor",
+          "url": "https://github.com/ejbills/DockDoor",
+          "description": "Window peeking, alt-tab and other enhancements for macOS"
+        },
+        {
+          "name": "EthanSK/Menu-Bar-Dock",
+          "url": "https://github.com/EthanSK/Menu-Bar-Dock",
+          "description": "Put the MacOS dock of apps in the menu bar (with customizability)"
+        },
+        {
+          "name": "exelban/stats",
+          "url": "https://github.com/exelban/stats",
+          "description": "macOS system monitor in your menu bar"
+        },
+        {
+          "name": "FuzzyIdeas/MusicDecoy",
+          "url": "https://github.com/FuzzyIdeas/MusicDecoy",
+          "description": ""
+        },
+        {
+          "name": "Gcenx/macOS_Wine_builds",
+          "url": "https://github.com/Gcenx/macOS_Wine_builds",
+          "description": "The Official Winehq macOS Packages"
+        },
+        {
+          "name": "Hammerspoon/hammerspoon",
+          "url": "https://github.com/Hammerspoon/hammerspoon",
+          "description": "Staggeringly powerful macOS desktop automation with Lua"
+        },
+        {
+          "name": "Hammerspoon/Hammerspoon2",
+          "url": "https://github.com/Hammerspoon/Hammerspoon2",
+          "description": "macOS desktop automation for programmers. Making the runtime, funtime."
+        },
+        {
+          "name": "Hammerspoon/Spoons",
+          "url": "https://github.com/Hammerspoon/Spoons",
+          "description": "The official repository of Spoon plugins"
+        },
+        {
+          "name": "Homebrew/brew",
+          "url": "https://github.com/Homebrew/brew",
+          "description": "🍺 The Package Manager for Everywhere"
+        },
+        {
+          "name": "Homebrew/homebrew-cask",
+          "url": "https://github.com/Homebrew/homebrew-cask",
+          "description": "🍻 Default casks (upstream binary packages) for the package manager for everywhere"
+        },
+        {
+          "name": "Homebrew/homebrew-core",
+          "url": "https://github.com/Homebrew/homebrew-core",
+          "description": "🍻 Default and OSS formulae (built-from-source packages) for the package manager for everywhere"
+        },
+        {
+          "name": "Homebrew/install",
+          "url": "https://github.com/Homebrew/install",
+          "description": "📥 Homebrew (un)installer"
+        },
+        {
+          "name": "IngmarStein/Monolingual",
+          "url": "https://github.com/IngmarStein/Monolingual",
+          "description": "Remove unnecessary language resources from macOS."
+        },
+        {
+          "name": "jacobsalmela/tccutil",
+          "url": "https://github.com/jacobsalmela/tccutil",
+          "description": "♿️  Command line tool to modify OS X's accessibility database (TCC.db)"
+        },
+        {
+          "name": "jakehilborn/displayplacer",
+          "url": "https://github.com/jakehilborn/displayplacer",
+          "description": "macOS command line utility to configure multi-display resolutions and arrangements. Essentially XRandR for macOS."
+        },
+        {
+          "name": "Jaysce/Spaceman",
+          "url": "https://github.com/Jaysce/Spaceman",
+          "description": "A macOS app to view Spaces / Virtual Desktops in the menu bar"
+        },
+        {
+          "name": "jcsalterego/pngpaste",
+          "url": "https://github.com/jcsalterego/pngpaste",
+          "description": "Paste PNG into files, much like pbpaste does for text."
+        },
+        {
+          "name": "js4jiang5/BattOpt",
+          "url": "https://github.com/js4jiang5/BattOpt",
+          "description": "Macbook battery Maintenance Utility with hybrid CLI and GUI interface. Both Apple and Inte-Silicon Macbooks are supported."
+        },
+        {
+          "name": "jwise/HoRNDIS",
+          "url": "https://github.com/jwise/HoRNDIS",
+          "description": "Android USB tethering driver for Mac OS X"
+        },
+        {
+          "name": "keycastr/keycastr",
+          "url": "https://github.com/keycastr/keycastr",
+          "description": "KeyCastr, an open-source keystroke visualizer"
+        },
+        {
+          "name": "kfix/ddcctl",
+          "url": "https://github.com/kfix/ddcctl",
+          "description": "DDC monitor controls (brightness) for Mac OSX command line"
+        },
+        {
+          "name": "linearmouse/linearmouse",
+          "url": "https://github.com/linearmouse/linearmouse",
+          "description": "The mouse and trackpad utility for Mac."
+        },
+        {
+          "name": "lra/mackup",
+          "url": "https://github.com/lra/mackup",
+          "description": "Backup and keep your application settings in sync."
+        },
+        {
+          "name": "mac-cleanup/mac-cleanup-py",
+          "url": "https://github.com/mac-cleanup/mac-cleanup-py",
+          "description": "👨‍💻 Python cleanup script for macOS"
+        },
+        {
+          "name": "macfuse/macfuse",
+          "url": "https://github.com/macfuse/macfuse",
+          "description": "macFUSE umbrella repository"
+        },
+        {
+          "name": "macmade/Hot",
+          "url": "https://github.com/macmade/Hot",
+          "description": "Hot is macOS menu bar application that displays the CPU speed limit due to thermal issues."
+        },
+        {
+          "name": "macos-fuse-t/fuse-t",
+          "url": "https://github.com/macos-fuse-t/fuse-t",
+          "description": ""
+        },
+        {
+          "name": "macos-fuse-t/homebrew-cask",
+          "url": "https://github.com/macos-fuse-t/homebrew-cask",
+          "description": ""
+        },
+        {
+          "name": "martido/homebrew-graph",
+          "url": "https://github.com/martido/homebrew-graph",
+          "description": "Creates a dependency graph of Homebrew formulae."
+        },
+        {
+          "name": "mas-cli/mas",
+          "url": "https://github.com/mas-cli/mas",
+          "description": ":package: Mac App Store command-line interface"
+        },
+        {
+          "name": "nchudleigh/vimac",
+          "url": "https://github.com/nchudleigh/vimac",
+          "description": "Productive macOS keyboard-driven navigation"
+        },
+        {
+          "name": "nriley/brightness",
+          "url": "https://github.com/nriley/brightness",
+          "description": "Command-line display brightness control for macOS."
+        },
+        {
+          "name": "objective-see/KnockKnock",
+          "url": "https://github.com/objective-see/KnockKnock",
+          "description": "Like AutoRuns ...but for macOS!"
+        },
+        {
+          "name": "objective-see/LuLu",
+          "url": "https://github.com/objective-see/LuLu",
+          "description": "LuLu is the free open-source macOS firewall"
+        },
+        {
+          "name": "odlp/bluesnooze",
+          "url": "https://github.com/odlp/bluesnooze",
+          "description": "Sleeping Mac = Bluetooth off"
+        },
+        {
+          "name": "philocalyst/infat",
+          "url": "https://github.com/philocalyst/infat",
+          "description": "A command line tool to set default openers for file formats and url schemes on macos"
+        },
+        {
+          "name": "raycast/extensions",
+          "url": "https://github.com/raycast/extensions",
+          "description": "Everything you need to extend Raycast."
+        },
+        {
+          "name": "raycast/extensions-swift-tools",
+          "url": "https://github.com/raycast/extensions-swift-tools",
+          "description": "Utility to use Swift in a Raycast extension"
+        },
+        {
+          "name": "rgcr/m-cli",
+          "url": "https://github.com/rgcr/m-cli",
+          "description": " Swiss Army Knife for macOS"
+        },
+        {
+          "name": "ronitsingh10/FineTune",
+          "url": "https://github.com/ronitsingh10/FineTune",
+          "description": "FineTune, a macOS menu bar app for per-app volume control, multi-device output, audio routing, and 10-band EQ. Free and open-source alternative to SoundSource."
+        },
+        {
+          "name": "ruittenb/Spaceman",
+          "url": "https://github.com/ruittenb/Spaceman",
+          "description": "A macOS app for viewing and switching Spaces (Virtual Desktops) from the menu bar"
+        },
+        {
+          "name": "saagarjha/unxip",
+          "url": "https://github.com/saagarjha/unxip",
+          "description": "A fast Xcode unarchiver"
+        },
+        {
+          "name": "sderosiaux/launchdeck",
+          "url": "https://github.com/sderosiaux/launchdeck",
+          "description": "See what your Mac runs behind your back — every background service on one screen, and a safe way to shut it down"
+        },
+        {
+          "name": "sindresorhus/KeyboardShortcuts",
+          "url": "https://github.com/sindresorhus/KeyboardShortcuts",
+          "description": "⌨️ Add user-customizable global keyboard shortcuts (hotkeys) to your macOS app in minutes"
+        },
+        {
+          "name": "sindresorhus/LaunchAtLogin-Modern",
+          "url": "https://github.com/sindresorhus/LaunchAtLogin-Modern",
+          "description": "Add “Launch at Login” functionality to your macOS app in seconds"
+        },
+        {
+          "name": "sindresorhus/Plash",
+          "url": "https://github.com/sindresorhus/Plash",
+          "description": "💦 Make any website your Mac desktop wallpaper"
+        },
+        {
+          "name": "sparkle-project/Sparkle",
+          "url": "https://github.com/sparkle-project/Sparkle",
+          "description": "A software update framework for macOS"
+        },
+        {
+          "name": "syncthing/syncthing-macos",
+          "url": "https://github.com/syncthing/syncthing-macos",
+          "description": "Official frugal and native macOS Syncthing application bundle"
+        },
+        {
+          "name": "t2linux/wiki",
+          "url": "https://github.com/t2linux/wiki",
+          "description": "Repository for the t2linux.org wiki"
+        },
+        {
+          "name": "toy/blueutil",
+          "url": "https://github.com/toy/blueutil",
+          "description": "CLI for bluetooth on OSX: power, discoverable state, list, inquire devices, connect, info, …"
+        },
+        {
+          "name": "TuringSoftware/CrystalFetch",
+          "url": "https://github.com/TuringSoftware/CrystalFetch",
+          "description": "macOS UI for creating Windows installer ISO from UUPDump"
+        },
+        {
+          "name": "tw93/Mole",
+          "url": "https://github.com/tw93/Mole",
+          "description": "🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps."
+        },
+        {
+          "name": "waydabber/BetterDisplay",
+          "url": "https://github.com/waydabber/BetterDisplay",
+          "description": "Unlock your displays on your Mac. Flexible HiDPI scaling, XDR/HDR extra brightness, virtual screens, DDC control, image adjustments, PIP/streaming, EDID override. More info -  betterdisplay.pro/guide"
+        },
+        {
+          "name": "waydabber/m1ddc",
+          "url": "https://github.com/waydabber/m1ddc",
+          "description": "This little tool controls external displays (connected via USB-C/DisplayPort Alt Mode) using DDC/CI on Apple Silicon Macs. Useful to embed in various scripts."
+        },
+        {
+          "name": "XcodesOrg/xcodes",
+          "url": "https://github.com/XcodesOrg/xcodes",
+          "description": "The best command-line tool to install and switch between multiple versions of Xcode."
+        },
+        {
+          "name": "xzhih/one-key-hidpi",
+          "url": "https://github.com/xzhih/one-key-hidpi",
+          "description": "Enable macOS HiDPI and have a native setting."
+        },
+        {
+          "name": "yannbertrand/macos-defaults",
+          "url": "https://github.com/yannbertrand/macos-defaults",
+          "description": "Incomplete list of macOS `defaults` commands with demos ✨"
+        },
+        {
+          "name": "zerobrewhq/zerobrew",
+          "url": "https://github.com/zerobrewhq/zerobrew",
+          "description": "An up to 10x faster Homebrew client"
+        }
+      ]
+    },
+    {
+      "name": "Android · Apps",
+      "slug": "android-apps",
+      "description": "FOSS Android apps, Termux and its add-ons, and Android dev frameworks.",
+      "url": "https://github.com/stars/DivitMittal/lists/android-apps",
+      "repos": [
+        {
+          "name": "AdAway/AdAway",
+          "url": "https://github.com/AdAway/AdAway",
+          "description": "AdAway is a free and open source ad blocker for Android."
+        },
+        {
+          "name": "Akylas/EnforceDoze",
+          "url": "https://github.com/Akylas/EnforceDoze",
+          "description": "Enable Doze mode immediately after screen off and turn off motion sensing to get best battery life"
+        },
+        {
+          "name": "alienware377/PurpleTV-ReVive",
+          "url": "https://github.com/alienware377/PurpleTV-ReVive",
+          "description": "PurpleTV ReVive: continuation of the great work. Third-party emotes, badges, pronouns and chat tweaks for the Twitch Android app. No ad blocking, no money mods."
+        },
+        {
+          "name": "aload0/AppLock",
+          "url": "https://github.com/aload0/AppLock",
+          "description": "Powerful privacy tool to lock apps from intruders"
+        },
+        {
+          "name": "aoya111/Telegami",
+          "url": "https://github.com/aoya111/Telegami",
+          "description": "Fold Telegram to your will."
+        },
+        {
+          "name": "bitwarden/android",
+          "url": "https://github.com/bitwarden/android",
+          "description": "Bitwarden mobile apps (Password Manager and Authenticator) for Android."
+        },
+        {
+          "name": "catpuppyapp/PuppyGit",
+          "url": "https://github.com/catpuppyapp/PuppyGit",
+          "description": "An android git client"
+        },
+        {
+          "name": "codeg0blin/video-live-wallpaper",
+          "url": "https://github.com/codeg0blin/video-live-wallpaper",
+          "description": "Simple app to select a video for live wallpaper on home screen or lock screen"
+        },
+        {
+          "name": "d4rken-org/sdmaid-se",
+          "url": "https://github.com/d4rken-org/sdmaid-se",
+          "description": "SD Maid 2/SE is Android's most thorough cleaning tool."
+        },
+        {
+          "name": "DanGLVK/Hide-Navbar",
+          "url": "https://github.com/DanGLVK/Hide-Navbar",
+          "description": "Hide Navbar"
+        },
+        {
+          "name": "darshanparajuli/LogcatReader",
+          "url": "https://github.com/darshanparajuli/LogcatReader",
+          "description": "A simple app for viewing logcat logs on an android device."
+        },
+        {
+          "name": "deltazefiro/Amarok-Hider",
+          "url": "https://github.com/deltazefiro/Amarok-Hider",
+          "description": "Hide your private files and apps with a single click."
+        },
+        {
+          "name": "devindudeman/nix-android",
+          "url": "https://github.com/devindudeman/nix-android",
+          "description": ""
+        },
+        {
+          "name": "DivitMittal/android-kvm",
+          "url": "https://github.com/DivitMittal/android-kvm",
+          "description": "Edge-triggered software KVM in Rust: captures host keyboard and mouse with lan-mouse crates and injects UHID reports into Android over ADB through the scrcpy control socket, with no app on the device"
+        },
+        {
+          "name": "Droid-ify/client",
+          "url": "https://github.com/Droid-ify/client",
+          "description": "Clutterfree F-Droid client, [mirror] https://codeberg.org/droidify/client"
+        },
+        {
+          "name": "dwightfowler/wear-os",
+          "url": "https://github.com/dwightfowler/wear-os",
+          "description": ""
+        },
+        {
+          "name": "EFForg/apkeep",
+          "url": "https://github.com/EFForg/apkeep",
+          "description": "A command-line tool for downloading APK files from various sources"
+        },
+        {
+          "name": "expo/expo",
+          "url": "https://github.com/expo/expo",
+          "description": "An open-source framework for making universal native apps with React. Expo runs on Android, iOS, and the web."
+        },
+        {
+          "name": "flutter/flutter",
+          "url": "https://github.com/flutter/flutter",
+          "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond"
+        },
+        {
+          "name": "FossifyOrg/File-Manager",
+          "url": "https://github.com/FossifyOrg/File-Manager",
+          "description": "Easy app for managing your files without ads, respecting your privacy & security"
+        },
+        {
+          "name": "FossifyOrg/Gallery",
+          "url": "https://github.com/FossifyOrg/Gallery",
+          "description": "Browse your memories without any interruptions with this photo and video gallery"
+        },
+        {
+          "name": "Genymobile/scrcpy",
+          "url": "https://github.com/Genymobile/scrcpy",
+          "description": "Display and control your Android device"
+        },
+        {
+          "name": "gezimos/inkOS",
+          "url": "https://github.com/gezimos/inkOS",
+          "description": "Text based & E-ink friendly Android Launcher"
+        },
+        {
+          "name": "guardianproject/orbot-android",
+          "url": "https://github.com/guardianproject/orbot-android",
+          "description": "The Github home of Orbot: Tor on Android (Also available on gitlab!)"
+        },
+        {
+          "name": "home-assistant/android",
+          "url": "https://github.com/home-assistant/android",
+          "description": "Home Assistant Companion for Android"
+        },
+        {
+          "name": "howeyc/crocgui",
+          "url": "https://github.com/howeyc/crocgui",
+          "description": "GUI for croc"
+        },
+        {
+          "name": "ImranR98/Obtainium",
+          "url": "https://github.com/ImranR98/Obtainium",
+          "description": "Get Android app updates straight from the source."
+        },
+        {
+          "name": "jqssun/android-titanium-browser",
+          "url": "https://github.com/jqssun/android-titanium-browser",
+          "description": "Secure open-source Android browser with support for extensions"
+        },
+        {
+          "name": "Julow/Unexpected-Keyboard",
+          "url": "https://github.com/Julow/Unexpected-Keyboard",
+          "description": "A lightweight keyboard for Android"
+        },
+        {
+          "name": "kamgurgul/cpu-info",
+          "url": "https://github.com/kamgurgul/cpu-info",
+          "description": "CPU Info is a multiplatform application which provides information about device hardware and software"
+        },
+        {
+          "name": "koreader/koreader",
+          "url": "https://github.com/koreader/koreader",
+          "description": "An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices"
+        },
+        {
+          "name": "kvmy666/duoStatusBar",
+          "url": "https://github.com/kvmy666/duoStatusBar",
+          "description": "DouStatusBar"
+        },
+        {
+          "name": "Kwasow/Musekit",
+          "url": "https://github.com/Kwasow/Musekit",
+          "description": "A swiss army knife for musicians"
+        },
+        {
+          "name": "LawnchairLauncher/lawnchair",
+          "url": "https://github.com/LawnchairLauncher/lawnchair",
+          "description": "No clever tagline needed."
+        },
+        {
+          "name": "leizhiyuan/rexpocket",
+          "url": "https://github.com/leizhiyuan/rexpocket",
+          "description": "Android client for Rex, the terminal multiplexer: see every host, session and tab, and open any pane as a full-screen terminal (Ghostty emulator). Made for driving AI coding agents - pi, Claude Code, Codex, Gemini - from your phone, over LAN or a built-in Tailscale node."
+        },
+        {
+          "name": "LineageOS/android",
+          "url": "https://github.com/LineageOS/android",
+          "description": ""
+        },
+        {
+          "name": "Mangi-11/Eta",
+          "url": "https://github.com/Mangi-11/Eta",
+          "description": "System-level Android AI Agent with direct OS access. | Android 系统级 AI Agent——越过沙盒，让模型访问底层API、屏幕、终端与你的数据"
+        },
+        {
+          "name": "markusfisch/ShaderEditor",
+          "url": "https://github.com/markusfisch/ShaderEditor",
+          "description": "Android app to create GLSL shaders and use them as live wallpaper"
+        },
+        {
+          "name": "mastodon/mastodon-android",
+          "url": "https://github.com/mastodon/mastodon-android",
+          "description": "Official Android app for Mastodon"
+        },
+        {
+          "name": "microg/GmsCore",
+          "url": "https://github.com/microg/GmsCore",
+          "description": "Free implementation of Play Services"
+        },
+        {
+          "name": "MuntashirAkon/AppManager",
+          "url": "https://github.com/MuntashirAkon/AppManager",
+          "description": "A full-featured package manager and viewer for Android"
+        },
+        {
+          "name": "nix-community/nix-on-droid",
+          "url": "https://github.com/nix-community/nix-on-droid",
+          "description": "Nix-enabled environment for your Android device. [maintainers=@t184256]"
+        },
+        {
+          "name": "ossappscollective/OSS-DocumentScanner",
+          "url": "https://github.com/ossappscollective/OSS-DocumentScanner",
+          "description": "Document scanning app"
+        },
+        {
+          "name": "otouotouotou/Pab",
+          "url": "https://github.com/otouotouotou/Pab",
+          "description": "Peek a boo"
+        },
+        {
+          "name": "PeterCxy/Shelter",
+          "url": "https://github.com/PeterCxy/Shelter",
+          "description": "This repository is a mirror of https://gitea.angry.im/PeterCxy/Shelter. For bug reports, use https://lists.sr.ht/~petercxy/shelter"
+        },
+        {
+          "name": "PickleHik3/nix-on-droid",
+          "url": "https://github.com/PickleHik3/nix-on-droid",
+          "description": "Nix-enabled environment for your Android device. [maintainers=@t184256,@Gerschtli]"
+        },
+        {
+          "name": "PickleHik3/termux-api",
+          "url": "https://github.com/PickleHik3/termux-api",
+          "description": "Termux add-on app which exposes device functionality as API to command line programs."
+        },
+        {
+          "name": "PickleHik3/termux-launcher",
+          "url": "https://github.com/PickleHik3/termux-launcher",
+          "description": "Personal proof-of-concept Termux-based Android launcher, built from Termux-Monet + TEL ideas."
+        },
+        {
+          "name": "PickleHik3/termux-styling",
+          "url": "https://github.com/PickleHik3/termux-styling",
+          "description": "Termux add-on app for customizing the terminal font and color theme."
+        },
+        {
+          "name": "ravindu644/Droidspaces-OSS",
+          "url": "https://github.com/ravindu644/Droidspaces-OSS",
+          "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty"
+        },
+        {
+          "name": "researchxxl/syncthing-android",
+          "url": "https://github.com/researchxxl/syncthing-android",
+          "description": "Syncthing-Fork - A Syncthing Wrapper for Android."
+        },
+        {
+          "name": "SanmerApps/PI",
+          "url": "https://github.com/SanmerApps/PI",
+          "description": "PackageInstaller"
+        },
+        {
+          "name": "seedvault-app/seedvault",
+          "url": "https://github.com/seedvault-app/seedvault",
+          "description": "A backup application for the Android Open Source Project."
+        },
+        {
+          "name": "tailscale/tailscale-android",
+          "url": "https://github.com/tailscale/tailscale-android",
+          "description": "Tailscale Android Client"
+        },
+        {
+          "name": "termux-user-repository/tur",
+          "url": "https://github.com/termux-user-repository/tur",
+          "description": "A place for all types of Termux packages."
+        },
+        {
+          "name": "termux/termux-api",
+          "url": "https://github.com/termux/termux-api",
+          "description": "Termux add-on app which exposes device functionality as API to command line programs."
+        },
+        {
+          "name": "termux/termux-app",
+          "url": "https://github.com/termux/termux-app",
+          "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages."
+        },
+        {
+          "name": "termux/termux-float",
+          "url": "https://github.com/termux/termux-float",
+          "description": "Termux add-on app to show the terminal in a floating terminal window."
+        },
+        {
+          "name": "termux/termux-styling",
+          "url": "https://github.com/termux/termux-styling",
+          "description": "Termux add-on app for customizing the terminal font and color theme."
+        },
+        {
+          "name": "termux/termux-widget",
+          "url": "https://github.com/termux/termux-widget",
+          "description": "Termux add-on app which adds shortcuts to commands on the home screen."
+        },
+        {
+          "name": "thunderbird/thunderbird-android",
+          "url": "https://github.com/thunderbird/thunderbird-android",
+          "description": "Thunderbird for Android – Open Source Email App for Android (fka K-9 Mail)"
+        },
+        {
+          "name": "tiann/iDroid",
+          "url": "https://github.com/tiann/iDroid",
+          "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation."
+        },
+        {
+          "name": "tswistak/Battery-Monitor",
+          "url": "https://github.com/tswistak/Battery-Monitor",
+          "description": "Battery Monitor for Android"
+        },
+        {
+          "name": "Waenhancer-Dev/WaEnhancer",
+          "url": "https://github.com/Waenhancer-Dev/WaEnhancer",
+          "description": "WhatsApp tools for Android"
+        },
+        {
+          "name": "whyorean/AuroraStore",
+          "url": "https://github.com/whyorean/AuroraStore",
+          "description": ""
+        },
+        {
+          "name": "WirelessAlien/ZipXtract",
+          "url": "https://github.com/WirelessAlien/ZipXtract",
+          "description": "A fully open source app to extract rar, zip, tar, bz2, gz, 7z, xz, jar and z etc (encrypted .zip & .7z supported)"
+        },
+        {
+          "name": "wxxsfxyzm/InstallerX-Revived",
+          "url": "https://github.com/wxxsfxyzm/InstallerX-Revived",
+          "description": "More Expressive InstallerX !"
+        },
+        {
+          "name": "Xed-Editor/Xed-Editor",
+          "url": "https://github.com/Xed-Editor/Xed-Editor",
+          "description": "Advanced Text Editor for Android"
+        },
+        {
+          "name": "xZenLabs/zen-os",
+          "url": "https://github.com/xZenLabs/zen-os",
+          "description": "A clean, minimal E-Reader experience"
+        },
+        {
+          "name": "YeapGuy/VolumeScroll",
+          "url": "https://github.com/YeapGuy/VolumeScroll",
+          "description": "Scroll anywhere using volume buttons (Android)"
+        }
+      ]
+    },
+    {
       "name": "Finance, Quant & Web3",
       "slug": "finance-quant-web3",
       "description": "Quant research, trading, market data, personal finance and crypto.",
@@ -657,7 +1939,7 @@
         {
           "name": "the-open-engine/zeroshot",
           "url": "https://github.com/the-open-engine/zeroshot",
-          "description": "The meta factory. Build your own software factory as a fully customisable directed cyclic graph of agents and deterministic scripts the engine enforces. Like CI, but starts at the issue (and naturally supports loops unlike a DAG). Runs parallel jobs locally on top of your model subscription."
+          "description": "The open-source engine for building autonomous software factories. Combine coding agents and scripts in a fully customizable graph with deterministic control flow. Run locally on your existing model subscriptions."
         },
         {
           "name": "toon-format/toon",
@@ -845,359 +2127,6 @@
       ]
     },
     {
-      "name": "Android · Apps",
-      "slug": "android-apps",
-      "description": "FOSS Android apps, Termux and its add-ons, and Android dev frameworks.",
-      "url": "https://github.com/stars/DivitMittal/lists/android-apps",
-      "repos": [
-        {
-          "name": "AdAway/AdAway",
-          "url": "https://github.com/AdAway/AdAway",
-          "description": "AdAway is a free and open source ad blocker for Android."
-        },
-        {
-          "name": "Akylas/EnforceDoze",
-          "url": "https://github.com/Akylas/EnforceDoze",
-          "description": "Enable Doze mode immediately after screen off and turn off motion sensing to get best battery life"
-        },
-        {
-          "name": "alienware377/PurpleTV-ReVive",
-          "url": "https://github.com/alienware377/PurpleTV-ReVive",
-          "description": "PurpleTV ReVive: continuation of the great work. Third-party emotes, badges, pronouns and chat tweaks for the Twitch Android app. No ad blocking, no money mods."
-        },
-        {
-          "name": "aload0/AppLock",
-          "url": "https://github.com/aload0/AppLock",
-          "description": "Powerful privacy tool to lock apps from intruders"
-        },
-        {
-          "name": "aoya111/Telegami",
-          "url": "https://github.com/aoya111/Telegami",
-          "description": "Fold Telegram to your will."
-        },
-        {
-          "name": "bitwarden/android",
-          "url": "https://github.com/bitwarden/android",
-          "description": "Bitwarden mobile apps (Password Manager and Authenticator) for Android."
-        },
-        {
-          "name": "catpuppyapp/PuppyGit",
-          "url": "https://github.com/catpuppyapp/PuppyGit",
-          "description": "An android git client"
-        },
-        {
-          "name": "codeg0blin/video-live-wallpaper",
-          "url": "https://github.com/codeg0blin/video-live-wallpaper",
-          "description": "Simple app to select a video for live wallpaper on home screen or lock screen"
-        },
-        {
-          "name": "d4rken-org/sdmaid-se",
-          "url": "https://github.com/d4rken-org/sdmaid-se",
-          "description": "SD Maid 2/SE is Android's most thorough cleaning tool."
-        },
-        {
-          "name": "DanGLVK/Hide-Navbar",
-          "url": "https://github.com/DanGLVK/Hide-Navbar",
-          "description": "Hide Navbar"
-        },
-        {
-          "name": "darshanparajuli/LogcatReader",
-          "url": "https://github.com/darshanparajuli/LogcatReader",
-          "description": "A simple app for viewing logcat logs on an android device."
-        },
-        {
-          "name": "deltazefiro/Amarok-Hider",
-          "url": "https://github.com/deltazefiro/Amarok-Hider",
-          "description": "Hide your private files and apps with a single click."
-        },
-        {
-          "name": "devindudeman/nix-android",
-          "url": "https://github.com/devindudeman/nix-android",
-          "description": ""
-        },
-        {
-          "name": "DivitMittal/android-kvm",
-          "url": "https://github.com/DivitMittal/android-kvm",
-          "description": "Edge-triggered software KVM in Rust: captures host keyboard and mouse with lan-mouse crates and injects UHID reports into Android over ADB through the scrcpy control socket, with no app on the device"
-        },
-        {
-          "name": "Droid-ify/client",
-          "url": "https://github.com/Droid-ify/client",
-          "description": "Clutterfree F-Droid client, [mirror] https://codeberg.org/droidify/client"
-        },
-        {
-          "name": "dwightfowler/wear-os",
-          "url": "https://github.com/dwightfowler/wear-os",
-          "description": ""
-        },
-        {
-          "name": "EFForg/apkeep",
-          "url": "https://github.com/EFForg/apkeep",
-          "description": "A command-line tool for downloading APK files from various sources"
-        },
-        {
-          "name": "expo/expo",
-          "url": "https://github.com/expo/expo",
-          "description": "An open-source framework for making universal native apps with React. Expo runs on Android, iOS, and the web."
-        },
-        {
-          "name": "flutter/flutter",
-          "url": "https://github.com/flutter/flutter",
-          "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond"
-        },
-        {
-          "name": "FossifyOrg/File-Manager",
-          "url": "https://github.com/FossifyOrg/File-Manager",
-          "description": "Easy app for managing your files without ads, respecting your privacy & security"
-        },
-        {
-          "name": "FossifyOrg/Gallery",
-          "url": "https://github.com/FossifyOrg/Gallery",
-          "description": "Browse your memories without any interruptions with this photo and video gallery"
-        },
-        {
-          "name": "Genymobile/scrcpy",
-          "url": "https://github.com/Genymobile/scrcpy",
-          "description": "Display and control your Android device"
-        },
-        {
-          "name": "gezimos/inkOS",
-          "url": "https://github.com/gezimos/inkOS",
-          "description": "Text based & E-ink friendly Android Launcher"
-        },
-        {
-          "name": "guardianproject/orbot-android",
-          "url": "https://github.com/guardianproject/orbot-android",
-          "description": "The Github home of Orbot: Tor on Android (Also available on gitlab!)"
-        },
-        {
-          "name": "home-assistant/android",
-          "url": "https://github.com/home-assistant/android",
-          "description": "Home Assistant Companion for Android"
-        },
-        {
-          "name": "howeyc/crocgui",
-          "url": "https://github.com/howeyc/crocgui",
-          "description": "GUI for croc"
-        },
-        {
-          "name": "ImranR98/Obtainium",
-          "url": "https://github.com/ImranR98/Obtainium",
-          "description": "Get Android app updates straight from the source."
-        },
-        {
-          "name": "jqssun/android-titanium-browser",
-          "url": "https://github.com/jqssun/android-titanium-browser",
-          "description": "Secure open-source Android browser with support for extensions"
-        },
-        {
-          "name": "Julow/Unexpected-Keyboard",
-          "url": "https://github.com/Julow/Unexpected-Keyboard",
-          "description": "A lightweight keyboard for Android"
-        },
-        {
-          "name": "kamgurgul/cpu-info",
-          "url": "https://github.com/kamgurgul/cpu-info",
-          "description": "CPU Info is a multiplatform application which provides information about device hardware and software"
-        },
-        {
-          "name": "koreader/koreader",
-          "url": "https://github.com/koreader/koreader",
-          "description": "An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices"
-        },
-        {
-          "name": "kvmy666/duoStatusBar",
-          "url": "https://github.com/kvmy666/duoStatusBar",
-          "description": "DouStatusBar"
-        },
-        {
-          "name": "Kwasow/Musekit",
-          "url": "https://github.com/Kwasow/Musekit",
-          "description": "A swiss army knife for musicians"
-        },
-        {
-          "name": "LawnchairLauncher/lawnchair",
-          "url": "https://github.com/LawnchairLauncher/lawnchair",
-          "description": "No clever tagline needed."
-        },
-        {
-          "name": "leizhiyuan/rexpocket",
-          "url": "https://github.com/leizhiyuan/rexpocket",
-          "description": "Android client for Rex, the terminal multiplexer: see every host, session and tab, and open any pane as a full-screen terminal (Ghostty emulator). Made for driving AI coding agents - pi, Claude Code, Codex, Gemini - from your phone, over LAN or a built-in Tailscale node."
-        },
-        {
-          "name": "LineageOS/android",
-          "url": "https://github.com/LineageOS/android",
-          "description": ""
-        },
-        {
-          "name": "Mangi-11/Eta",
-          "url": "https://github.com/Mangi-11/Eta",
-          "description": "System-level Android AI Agent with direct OS access. | Android 系统级 AI Agent——越过沙盒，让模型访问底层API、屏幕、终端与你的数据"
-        },
-        {
-          "name": "markusfisch/ShaderEditor",
-          "url": "https://github.com/markusfisch/ShaderEditor",
-          "description": "Android app to create GLSL shaders and use them as live wallpaper"
-        },
-        {
-          "name": "mastodon/mastodon-android",
-          "url": "https://github.com/mastodon/mastodon-android",
-          "description": "Official Android app for Mastodon"
-        },
-        {
-          "name": "microg/GmsCore",
-          "url": "https://github.com/microg/GmsCore",
-          "description": "Free implementation of Play Services"
-        },
-        {
-          "name": "MuntashirAkon/AppManager",
-          "url": "https://github.com/MuntashirAkon/AppManager",
-          "description": "A full-featured package manager and viewer for Android"
-        },
-        {
-          "name": "nix-community/nix-on-droid",
-          "url": "https://github.com/nix-community/nix-on-droid",
-          "description": "Nix-enabled environment for your Android device. [maintainers=@t184256]"
-        },
-        {
-          "name": "otouotouotou/Pab",
-          "url": "https://github.com/otouotouotou/Pab",
-          "description": "Peek a boo"
-        },
-        {
-          "name": "PeterCxy/Shelter",
-          "url": "https://github.com/PeterCxy/Shelter",
-          "description": "This repository is a mirror of https://gitea.angry.im/PeterCxy/Shelter. For bug reports, use https://lists.sr.ht/~petercxy/shelter"
-        },
-        {
-          "name": "PickleHik3/nix-on-droid",
-          "url": "https://github.com/PickleHik3/nix-on-droid",
-          "description": "Nix-enabled environment for your Android device. [maintainers=@t184256,@Gerschtli]"
-        },
-        {
-          "name": "PickleHik3/termux-api",
-          "url": "https://github.com/PickleHik3/termux-api",
-          "description": "Termux add-on app which exposes device functionality as API to command line programs."
-        },
-        {
-          "name": "PickleHik3/termux-launcher",
-          "url": "https://github.com/PickleHik3/termux-launcher",
-          "description": "Personal proof-of-concept Termux-based Android launcher, built from Termux-Monet + TEL ideas."
-        },
-        {
-          "name": "PickleHik3/termux-styling",
-          "url": "https://github.com/PickleHik3/termux-styling",
-          "description": "Termux add-on app for customizing the terminal font and color theme."
-        },
-        {
-          "name": "ravindu644/Droidspaces-OSS",
-          "url": "https://github.com/ravindu644/Droidspaces-OSS",
-          "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty"
-        },
-        {
-          "name": "researchxxl/syncthing-android",
-          "url": "https://github.com/researchxxl/syncthing-android",
-          "description": "Syncthing-Fork - A Syncthing Wrapper for Android."
-        },
-        {
-          "name": "SanmerApps/PI",
-          "url": "https://github.com/SanmerApps/PI",
-          "description": "PackageInstaller"
-        },
-        {
-          "name": "seedvault-app/seedvault",
-          "url": "https://github.com/seedvault-app/seedvault",
-          "description": "A backup application for the Android Open Source Project."
-        },
-        {
-          "name": "tailscale/tailscale-android",
-          "url": "https://github.com/tailscale/tailscale-android",
-          "description": "Tailscale Android Client"
-        },
-        {
-          "name": "termux-user-repository/tur",
-          "url": "https://github.com/termux-user-repository/tur",
-          "description": "A place for all types of Termux packages."
-        },
-        {
-          "name": "termux/termux-api",
-          "url": "https://github.com/termux/termux-api",
-          "description": "Termux add-on app which exposes device functionality as API to command line programs."
-        },
-        {
-          "name": "termux/termux-app",
-          "url": "https://github.com/termux/termux-app",
-          "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages."
-        },
-        {
-          "name": "termux/termux-float",
-          "url": "https://github.com/termux/termux-float",
-          "description": "Termux add-on app to show the terminal in a floating terminal window."
-        },
-        {
-          "name": "termux/termux-styling",
-          "url": "https://github.com/termux/termux-styling",
-          "description": "Termux add-on app for customizing the terminal font and color theme."
-        },
-        {
-          "name": "termux/termux-widget",
-          "url": "https://github.com/termux/termux-widget",
-          "description": "Termux add-on app which adds shortcuts to commands on the home screen."
-        },
-        {
-          "name": "thunderbird/thunderbird-android",
-          "url": "https://github.com/thunderbird/thunderbird-android",
-          "description": "Thunderbird for Android – Open Source Email App for Android (fka K-9 Mail)"
-        },
-        {
-          "name": "tiann/iDroid",
-          "url": "https://github.com/tiann/iDroid",
-          "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation."
-        },
-        {
-          "name": "tswistak/Battery-Monitor",
-          "url": "https://github.com/tswistak/Battery-Monitor",
-          "description": "Battery Monitor for Android"
-        },
-        {
-          "name": "Waenhancer-Dev/WaEnhancer",
-          "url": "https://github.com/Waenhancer-Dev/WaEnhancer",
-          "description": "WhatsApp tools for Android"
-        },
-        {
-          "name": "whyorean/AuroraStore",
-          "url": "https://github.com/whyorean/AuroraStore",
-          "description": ""
-        },
-        {
-          "name": "WirelessAlien/ZipXtract",
-          "url": "https://github.com/WirelessAlien/ZipXtract",
-          "description": "A fully open source app to extract rar, zip, tar, bz2, gz, 7z, xz, jar and z etc (encrypted .zip & .7z supported)"
-        },
-        {
-          "name": "wxxsfxyzm/InstallerX-Revived",
-          "url": "https://github.com/wxxsfxyzm/InstallerX-Revived",
-          "description": "More Expressive InstallerX !"
-        },
-        {
-          "name": "Xed-Editor/Xed-Editor",
-          "url": "https://github.com/Xed-Editor/Xed-Editor",
-          "description": "Advanced Text Editor for Android"
-        },
-        {
-          "name": "xZenLabs/zen-os",
-          "url": "https://github.com/xZenLabs/zen-os",
-          "description": "A clean, minimal E-Reader experience"
-        },
-        {
-          "name": "YeapGuy/VolumeScroll",
-          "url": "https://github.com/YeapGuy/VolumeScroll",
-          "description": "Scroll anywhere using volume buttons (Android)"
-        }
-      ]
-    },
-    {
       "name": "Android · Root & Mods",
       "slug": "android-root-mods",
       "description": "Root (Magisk, KernelSU, APatch), Xposed/LSPosed and Zygisk modules, integrity, kernels and recoveries.",
@@ -1366,7 +2295,7 @@
         {
           "name": "hxreborn/morphe-patches",
           "url": "https://github.com/hxreborn/morphe-patches",
-          "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe."
+          "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 250+ apps with Morphe."
         },
         {
           "name": "hxreborn/punch-hole-download-progress",
@@ -1526,7 +2455,7 @@
         {
           "name": "MeowDump/Integrity-Box",
           "url": "https://github.com/MeowDump/Integrity-Box",
-          "description": "A toolkit for managing Play Integrity & System Environment"
+          "description": "A comprehensive suite designed to help apps remain compatible with compromised environments"
         },
         {
           "name": "merbah3266/LSPosed_Shortcut",
@@ -1549,11 +2478,6 @@
           "description": "WebUI X from MMRL but portable!"
         },
         {
-          "name": "MorpheApp/MicroG-RE",
-          "url": "https://github.com/MorpheApp/MicroG-RE",
-          "description": "GmsCore fork for Morphe patched apps"
-        },
-        {
           "name": "MorpheApp/morphe-desktop",
           "url": "https://github.com/MorpheApp/morphe-desktop",
           "description": "Morphe desktop patching tool"
@@ -1562,6 +2486,11 @@
           "name": "MorpheApp/morphe-manager",
           "url": "https://github.com/MorpheApp/morphe-manager",
           "description": "Morphe app patcher for Android"
+        },
+        {
+          "name": "MorpheApp/morphe-microg",
+          "url": "https://github.com/MorpheApp/morphe-microg",
+          "description": "GmsCore fork for Morphe patched apps"
         },
         {
           "name": "MorpheApp/morphe-patcher",
@@ -1935,11 +2864,6 @@
           "name": "pythops/impala",
           "url": "https://github.com/pythops/impala",
           "description": "🛜 TUI for managing wifi on Linux"
-        },
-        {
-          "name": "Qezta/ssh",
-          "url": "https://github.com/Qezta/ssh",
-          "description": "ssh divit@qezta.com: SSH terminal portfolio mirroring divit.qezta.com, built on wish + Bubble Tea"
         },
         {
           "name": "rustdesk/rustdesk",
@@ -2326,11 +3250,6 @@
           "description": "Neon: Serverless Postgres. We separated storage and compute to offer autoscaling, code-like database branching, and scale to zero."
         },
         {
-          "name": "nicklockwood/SwiftFormat",
-          "url": "https://github.com/nicklockwood/SwiftFormat",
-          "description": "A command-line tool and Xcode Extension for formatting Swift code"
-        },
-        {
           "name": "numtide/treefmt",
           "url": "https://github.com/numtide/treefmt",
           "description": "the formatter multiplexer [maintainers=@zimbatm,@brianmcgee]"
@@ -2434,6 +3353,11 @@
           "name": "rbenv/rbenv",
           "url": "https://github.com/rbenv/rbenv",
           "description": "Manage your app's Ruby environment"
+        },
+        {
+          "name": "swiftformat/SwiftFormat",
+          "url": "https://github.com/swiftformat/SwiftFormat",
+          "description": "A command-line tool and Xcode Extension for formatting Swift code"
         },
         {
           "name": "swiftlang/sourcekit-lsp",
@@ -2739,11 +3663,6 @@
           "description": "Official QEMU mirror. Please see https://www.qemu.org/contribute/ for how to submit changes to QEMU. Pull Requests are disabled. Please only use release tarballs from the QEMU website."
         },
         {
-          "name": "Qezta/infra",
-          "url": "https://github.com/Qezta/infra",
-          "description": "Qezta's infrastructure as code: GitHub org, repositories, teams and DNS (OpenTofu, Terranix, Terragrunt)"
-        },
-        {
           "name": "SagerNet/sing-box",
           "url": "https://github.com/SagerNet/sing-box",
           "description": "The universal proxy platform"
@@ -3025,384 +3944,6 @@
           "name": "XiaoMi/ha_xiaomi_home",
           "url": "https://github.com/XiaoMi/ha_xiaomi_home",
           "description": "Xiaomi Home Integration for Home Assistant"
-        }
-      ]
-    },
-    {
-      "name": "macOS",
-      "slug": "macos",
-      "description": "macOS-only apps and utilities.",
-      "url": "https://github.com/stars/DivitMittal/lists/macos",
-      "repos": [
-        {
-          "name": "AFK-surf/xnulinux",
-          "url": "https://github.com/AFK-surf/xnulinux",
-          "description": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)"
-        },
-        {
-          "name": "ahmetb/Iris",
-          "url": "https://github.com/ahmetb/Iris",
-          "description": "Webcam mirror window for macOS"
-        },
-        {
-          "name": "alienator88/Pearcleaner",
-          "url": "https://github.com/alienator88/Pearcleaner",
-          "description": "A free, source-available and fair-code licensed mac app cleaner"
-        },
-        {
-          "name": "AppHouseKitchen/AlDente-Battery_Care_and_Monitoring",
-          "url": "https://github.com/AppHouseKitchen/AlDente-Battery_Care_and_Monitoring",
-          "description": "Menu bar Tool to set Charge Limits and Prolong Battery Lifespan"
-        },
-        {
-          "name": "apple-oss-distributions/xnu",
-          "url": "https://github.com/apple-oss-distributions/xnu",
-          "description": ""
-        },
-        {
-          "name": "apple/container",
-          "url": "https://github.com/apple/container",
-          "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon."
-        },
-        {
-          "name": "apple/containerization",
-          "url": "https://github.com/apple/containerization",
-          "description": "Containerization is a Swift package for running Linux containers on macOS."
-        },
-        {
-          "name": "apple/game-porting-toolkit",
-          "url": "https://github.com/apple/game-porting-toolkit",
-          "description": "Resources for porting games and engines to Apple platforms"
-        },
-        {
-          "name": "asmvik/skhd",
-          "url": "https://github.com/asmvik/skhd",
-          "description": "Simple hotkey daemon for macOS"
-        },
-        {
-          "name": "asmvik/yabai",
-          "url": "https://github.com/asmvik/yabai",
-          "description": "A tiling window manager for macOS based on binary space partitioning"
-        },
-        {
-          "name": "BlueM/cliclick",
-          "url": "https://github.com/BlueM/cliclick",
-          "description": "macOS CLI tool for emulating mouse and keyboard events"
-        },
-        {
-          "name": "christippett/raycast-export-explorer",
-          "url": "https://github.com/christippett/raycast-export-explorer",
-          "description": "Decrypt and view your Raycast notes + other exported data"
-        },
-        {
-          "name": "CodySchrank/gSwitch",
-          "url": "https://github.com/CodySchrank/gSwitch",
-          "description": "macOS menu bar app that allows control over the gpu on dual gpu macbooks"
-        },
-        {
-          "name": "consolelabs/hidden",
-          "url": "https://github.com/consolelabs/hidden",
-          "description": "An ultra-light MacOS utility that helps hide menu bar icons"
-        },
-        {
-          "name": "darrylmorley/whatcable",
-          "url": "https://github.com/darrylmorley/whatcable",
-          "description": "macOS menu bar app that tells you, in plain English, what each USB-C cable plugged into your Mac can actually do"
-        },
-        {
-          "name": "dbalatero/VimMode.spoon",
-          "url": "https://github.com/dbalatero/VimMode.spoon",
-          "description": "Adds vim keybindings to all OS X inputs"
-        },
-        {
-          "name": "DivitMittal/AudioResSwitcher-Launcher",
-          "url": "https://github.com/DivitMittal/AudioResSwitcher-Launcher",
-          "description": "Raycast and Vicinae extensions for macOS that enumerate and set CoreAudio physical stream formats (sample rate, bit depth, channels) through Swift helpers, with a Raycast menu bar format readout"
-        },
-        {
-          "name": "ejbills/DockDoor",
-          "url": "https://github.com/ejbills/DockDoor",
-          "description": "Window peeking, alt-tab and other enhancements for macOS"
-        },
-        {
-          "name": "EthanSK/Menu-Bar-Dock",
-          "url": "https://github.com/EthanSK/Menu-Bar-Dock",
-          "description": "Put the MacOS dock of apps in the menu bar (with customizability)"
-        },
-        {
-          "name": "exelban/stats",
-          "url": "https://github.com/exelban/stats",
-          "description": "macOS system monitor in your menu bar"
-        },
-        {
-          "name": "FuzzyIdeas/MusicDecoy",
-          "url": "https://github.com/FuzzyIdeas/MusicDecoy",
-          "description": ""
-        },
-        {
-          "name": "Hammerspoon/hammerspoon",
-          "url": "https://github.com/Hammerspoon/hammerspoon",
-          "description": "Staggeringly powerful macOS desktop automation with Lua"
-        },
-        {
-          "name": "Hammerspoon/Hammerspoon2",
-          "url": "https://github.com/Hammerspoon/Hammerspoon2",
-          "description": "macOS desktop automation for programmers. Making the runtime, funtime."
-        },
-        {
-          "name": "Hammerspoon/Spoons",
-          "url": "https://github.com/Hammerspoon/Spoons",
-          "description": "The official repository of Spoon plugins"
-        },
-        {
-          "name": "Homebrew/brew",
-          "url": "https://github.com/Homebrew/brew",
-          "description": "🍺 The Package Manager for Everywhere"
-        },
-        {
-          "name": "Homebrew/homebrew-cask",
-          "url": "https://github.com/Homebrew/homebrew-cask",
-          "description": "🍻 Default casks (upstream binary packages) for the package manager for everywhere"
-        },
-        {
-          "name": "Homebrew/homebrew-core",
-          "url": "https://github.com/Homebrew/homebrew-core",
-          "description": "🍻 Default and OSS formulae (built-from-source packages) for the package manager for everywhere"
-        },
-        {
-          "name": "Homebrew/install",
-          "url": "https://github.com/Homebrew/install",
-          "description": "📥 Homebrew (un)installer"
-        },
-        {
-          "name": "IngmarStein/Monolingual",
-          "url": "https://github.com/IngmarStein/Monolingual",
-          "description": "Remove unnecessary language resources from macOS."
-        },
-        {
-          "name": "jacobsalmela/tccutil",
-          "url": "https://github.com/jacobsalmela/tccutil",
-          "description": "♿️  Command line tool to modify OS X's accessibility database (TCC.db)"
-        },
-        {
-          "name": "jakehilborn/displayplacer",
-          "url": "https://github.com/jakehilborn/displayplacer",
-          "description": "macOS command line utility to configure multi-display resolutions and arrangements. Essentially XRandR for macOS."
-        },
-        {
-          "name": "Jaysce/Spaceman",
-          "url": "https://github.com/Jaysce/Spaceman",
-          "description": "A macOS app to view Spaces / Virtual Desktops in the menu bar"
-        },
-        {
-          "name": "jcsalterego/pngpaste",
-          "url": "https://github.com/jcsalterego/pngpaste",
-          "description": "Paste PNG into files, much like pbpaste does for text."
-        },
-        {
-          "name": "js4jiang5/BattOpt",
-          "url": "https://github.com/js4jiang5/BattOpt",
-          "description": "Macbook battery Maintenance Utility with hybrid CLI and GUI interface. Both Apple and Inte-Silicon Macbooks are supported."
-        },
-        {
-          "name": "jwise/HoRNDIS",
-          "url": "https://github.com/jwise/HoRNDIS",
-          "description": "Android USB tethering driver for Mac OS X"
-        },
-        {
-          "name": "keycastr/keycastr",
-          "url": "https://github.com/keycastr/keycastr",
-          "description": "KeyCastr, an open-source keystroke visualizer"
-        },
-        {
-          "name": "kfix/ddcctl",
-          "url": "https://github.com/kfix/ddcctl",
-          "description": "DDC monitor controls (brightness) for Mac OSX command line"
-        },
-        {
-          "name": "linearmouse/linearmouse",
-          "url": "https://github.com/linearmouse/linearmouse",
-          "description": "The mouse and trackpad utility for Mac."
-        },
-        {
-          "name": "lra/mackup",
-          "url": "https://github.com/lra/mackup",
-          "description": "Backup and keep your application settings in sync."
-        },
-        {
-          "name": "mac-cleanup/mac-cleanup-py",
-          "url": "https://github.com/mac-cleanup/mac-cleanup-py",
-          "description": "👨‍💻 Python cleanup script for macOS"
-        },
-        {
-          "name": "macfuse/macfuse",
-          "url": "https://github.com/macfuse/macfuse",
-          "description": "macFUSE umbrella repository"
-        },
-        {
-          "name": "macmade/Hot",
-          "url": "https://github.com/macmade/Hot",
-          "description": "Hot is macOS menu bar application that displays the CPU speed limit due to thermal issues."
-        },
-        {
-          "name": "macos-fuse-t/fuse-t",
-          "url": "https://github.com/macos-fuse-t/fuse-t",
-          "description": ""
-        },
-        {
-          "name": "macos-fuse-t/homebrew-cask",
-          "url": "https://github.com/macos-fuse-t/homebrew-cask",
-          "description": ""
-        },
-        {
-          "name": "martido/homebrew-graph",
-          "url": "https://github.com/martido/homebrew-graph",
-          "description": "Creates a dependency graph of Homebrew formulae."
-        },
-        {
-          "name": "mas-cli/mas",
-          "url": "https://github.com/mas-cli/mas",
-          "description": ":package: Mac App Store command-line interface"
-        },
-        {
-          "name": "nchudleigh/vimac",
-          "url": "https://github.com/nchudleigh/vimac",
-          "description": "Productive macOS keyboard-driven navigation"
-        },
-        {
-          "name": "nriley/brightness",
-          "url": "https://github.com/nriley/brightness",
-          "description": "Command-line display brightness control for macOS."
-        },
-        {
-          "name": "objective-see/KnockKnock",
-          "url": "https://github.com/objective-see/KnockKnock",
-          "description": "Like AutoRuns ...but for macOS!"
-        },
-        {
-          "name": "objective-see/LuLu",
-          "url": "https://github.com/objective-see/LuLu",
-          "description": "LuLu is the free open-source macOS firewall"
-        },
-        {
-          "name": "odlp/bluesnooze",
-          "url": "https://github.com/odlp/bluesnooze",
-          "description": "Sleeping Mac = Bluetooth off"
-        },
-        {
-          "name": "philocalyst/infat",
-          "url": "https://github.com/philocalyst/infat",
-          "description": "A command line tool to set default openers for file formats and url schemes on macos"
-        },
-        {
-          "name": "raycast/extensions",
-          "url": "https://github.com/raycast/extensions",
-          "description": "Everything you need to extend Raycast."
-        },
-        {
-          "name": "raycast/extensions-swift-tools",
-          "url": "https://github.com/raycast/extensions-swift-tools",
-          "description": "Utility to use Swift in a Raycast extension"
-        },
-        {
-          "name": "rgcr/m-cli",
-          "url": "https://github.com/rgcr/m-cli",
-          "description": " Swiss Army Knife for macOS"
-        },
-        {
-          "name": "ronitsingh10/FineTune",
-          "url": "https://github.com/ronitsingh10/FineTune",
-          "description": "FineTune, a macOS menu bar app for per-app volume control, multi-device output, audio routing, and 10-band EQ. Free and open-source alternative to SoundSource."
-        },
-        {
-          "name": "ruittenb/Spaceman",
-          "url": "https://github.com/ruittenb/Spaceman",
-          "description": "A macOS app for viewing and switching Spaces (Virtual Desktops) from the menu bar"
-        },
-        {
-          "name": "saagarjha/unxip",
-          "url": "https://github.com/saagarjha/unxip",
-          "description": "A fast Xcode unarchiver"
-        },
-        {
-          "name": "sderosiaux/launchdeck",
-          "url": "https://github.com/sderosiaux/launchdeck",
-          "description": "See what your Mac runs behind your back — every background service on one screen, and a safe way to shut it down"
-        },
-        {
-          "name": "sindresorhus/KeyboardShortcuts",
-          "url": "https://github.com/sindresorhus/KeyboardShortcuts",
-          "description": "⌨️ Add user-customizable global keyboard shortcuts (hotkeys) to your macOS app in minutes"
-        },
-        {
-          "name": "sindresorhus/LaunchAtLogin-Modern",
-          "url": "https://github.com/sindresorhus/LaunchAtLogin-Modern",
-          "description": "Add “Launch at Login” functionality to your macOS app in seconds"
-        },
-        {
-          "name": "sindresorhus/Plash",
-          "url": "https://github.com/sindresorhus/Plash",
-          "description": "💦 Make any website your Mac desktop wallpaper"
-        },
-        {
-          "name": "sparkle-project/Sparkle",
-          "url": "https://github.com/sparkle-project/Sparkle",
-          "description": "A software update framework for macOS"
-        },
-        {
-          "name": "syncthing/syncthing-macos",
-          "url": "https://github.com/syncthing/syncthing-macos",
-          "description": "Official frugal and native macOS Syncthing application bundle"
-        },
-        {
-          "name": "t2linux/wiki",
-          "url": "https://github.com/t2linux/wiki",
-          "description": "Repository for the t2linux.org wiki"
-        },
-        {
-          "name": "toy/blueutil",
-          "url": "https://github.com/toy/blueutil",
-          "description": "CLI for bluetooth on OSX: power, discoverable state, list, inquire devices, connect, info, …"
-        },
-        {
-          "name": "TuringSoftware/CrystalFetch",
-          "url": "https://github.com/TuringSoftware/CrystalFetch",
-          "description": "macOS UI for creating Windows installer ISO from UUPDump"
-        },
-        {
-          "name": "tw93/Mole",
-          "url": "https://github.com/tw93/Mole",
-          "description": "🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps."
-        },
-        {
-          "name": "waydabber/BetterDisplay",
-          "url": "https://github.com/waydabber/BetterDisplay",
-          "description": "Unlock your displays on your Mac. Flexible HiDPI scaling, XDR/HDR extra brightness, virtual screens, DDC control, image adjustments, PIP/streaming, EDID override. More info -  betterdisplay.pro/guide"
-        },
-        {
-          "name": "waydabber/m1ddc",
-          "url": "https://github.com/waydabber/m1ddc",
-          "description": "This little tool controls external displays (connected via USB-C/DisplayPort Alt Mode) using DDC/CI on Apple Silicon Macs. Useful to embed in various scripts."
-        },
-        {
-          "name": "XcodesOrg/xcodes",
-          "url": "https://github.com/XcodesOrg/xcodes",
-          "description": "The best command-line tool to install and switch between multiple versions of Xcode."
-        },
-        {
-          "name": "xzhih/one-key-hidpi",
-          "url": "https://github.com/xzhih/one-key-hidpi",
-          "description": "Enable macOS HiDPI and have a native setting."
-        },
-        {
-          "name": "yannbertrand/macos-defaults",
-          "url": "https://github.com/yannbertrand/macos-defaults",
-          "description": "Incomplete list of macOS `defaults` commands with demos ✨"
-        },
-        {
-          "name": "zerobrewhq/zerobrew",
-          "url": "https://github.com/zerobrewhq/zerobrew",
-          "description": "An up to 10x faster Homebrew client"
         }
       ]
     },
@@ -4057,234 +4598,6 @@
       ]
     },
     {
-      "name": "Web Browsers",
-      "slug": "web-browsers",
-      "description": "Browsers, browser extensions and userscripts.",
-      "url": "https://github.com/stars/DivitMittal/lists/web-browsers",
-      "repos": [
-        {
-          "name": "ajayyy/SponsorBlock",
-          "url": "https://github.com/ajayyy/SponsorBlock",
-          "description": "Skip YouTube video sponsors (browser extension)"
-        },
-        {
-          "name": "Alex313031/Mercury",
-          "url": "https://github.com/Alex313031/Mercury",
-          "description": "Firefox fork with compiler optimizations and patches from Librewolf, Waterfox, and GNU IceCat."
-        },
-        {
-          "name": "atlas-engineer/nyxt",
-          "url": "https://github.com/atlas-engineer/nyxt",
-          "description": "Nyxt - the hacker's browser."
-        },
-        {
-          "name": "browsh-org/browsh",
-          "url": "https://github.com/browsh-org/browsh",
-          "description": "A fully-modern text-based browser, rendering to TTY and browsers"
-        },
-        {
-          "name": "cavi-au/Consent-O-Matic",
-          "url": "https://github.com/cavi-au/Consent-O-Matic",
-          "description": "Browser extension that automatically fills out cookie popups based on your preferences"
-        },
-        {
-          "name": "chromium/chromium",
-          "url": "https://github.com/chromium/chromium",
-          "description": "The official GitHub mirror of the Chromium source"
-        },
-        {
-          "name": "darkreader/darkreader",
-          "url": "https://github.com/darkreader/darkreader",
-          "description": "Dark Reader Chrome and Firefox extension"
-        },
-        {
-          "name": "dessant/search-by-image",
-          "url": "https://github.com/dessant/search-by-image",
-          "description": "Browser extension for reverse image search, available for Chrome, Edge and Safari"
-        },
-        {
-          "name": "filips123/PWAsForFirefox",
-          "url": "https://github.com/filips123/PWAsForFirefox",
-          "description": "A tool to install, manage and use Progressive Web Apps (PWAs) in Mozilla Firefox"
-        },
-        {
-          "name": "Floorp-Projects/Floorp",
-          "url": "https://github.com/Floorp-Projects/Floorp",
-          "description": "All of source code of Floorp 12, the most Advanced and Fastest Firefox derivative 🦊"
-        },
-        {
-          "name": "gdh1995/vimium-c",
-          "url": "https://github.com/gdh1995/vimium-c",
-          "description": "A keyboard shortcut browser extension for keyboard-based navigation and tab operations with an advanced omnibar"
-        },
-        {
-          "name": "ghostery/ghostery-extension",
-          "url": "https://github.com/ghostery/ghostery-extension",
-          "description": "Ghostery Browser Extension for Firefox, Chrome, Opera, Edge and Safari"
-        },
-        {
-          "name": "gorhill/uBlock",
-          "url": "https://github.com/gorhill/uBlock",
-          "description": "uBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean."
-        },
-        {
-          "name": "greasemonkey/greasemonkey",
-          "url": "https://github.com/greasemonkey/greasemonkey",
-          "description": "Greasemonkey is a user script manager for Firefox."
-        },
-        {
-          "name": "Haojen/vimkey",
-          "url": "https://github.com/Haojen/vimkey",
-          "description": "⌨️ A browser extension, use the keyboard control browsers jumps, scrolling, switching tabs and more. support Safari, Chrome, andEdge"
-        },
-        {
-          "name": "ImDarkTom/ChatGPT-Search",
-          "url": "https://github.com/ImDarkTom/ChatGPT-Search",
-          "description": "Allows adding ChatGPT as a search engine in Firefox."
-        },
-        {
-          "name": "kkapsner/CanvasBlocker",
-          "url": "https://github.com/kkapsner/CanvasBlocker",
-          "description": "A Firefox extension to protect from being fingerprinted."
-        },
-        {
-          "name": "LadybirdBrowser/ladybird",
-          "url": "https://github.com/LadybirdBrowser/ladybird",
-          "description": "Truly independent web browser"
-        },
-        {
-          "name": "lightpanda-io/browser",
-          "url": "https://github.com/lightpanda-io/browser",
-          "description": "Lightpanda: the headless browser designed for AI and automation"
-        },
-        {
-          "name": "luk3yx/duckduckbang",
-          "url": "https://github.com/luk3yx/duckduckbang",
-          "description": "The DuckDuckBang! Firefox add-on."
-        },
-        {
-          "name": "lunu-bounir/allow-right-click",
-          "url": "https://github.com/lunu-bounir/allow-right-click",
-          "description": "A browser extension to release right-click context menu blockage"
-        },
-        {
-          "name": "mbnuqw/sidebery",
-          "url": "https://github.com/mbnuqw/sidebery",
-          "description": "Firefox extension for managing tabs and bookmarks in sidebar."
-        },
-        {
-          "name": "mozilla-firefox/firefox",
-          "url": "https://github.com/mozilla-firefox/firefox",
-          "description": "The official repository of Mozilla's Firefox web browser."
-        },
-        {
-          "name": "MrOtherGuy/firefox-csshacks",
-          "url": "https://github.com/MrOtherGuy/firefox-csshacks",
-          "description": "Collection of userstyles affecting the browser"
-        },
-        {
-          "name": "MrOtherGuy/fx-autoconfig",
-          "url": "https://github.com/MrOtherGuy/fx-autoconfig",
-          "description": "Load custom javascript in browser context"
-        },
-        {
-          "name": "notion-enhancer/notion-enhancer",
-          "url": "https://github.com/notion-enhancer/notion-enhancer",
-          "description": "An enhancer/customiser for the all-in-one productivity workspace Notion"
-        },
-        {
-          "name": "OhMyGuus/I-Still-Dont-Care-About-Cookies",
-          "url": "https://github.com/OhMyGuus/I-Still-Dont-Care-About-Cookies",
-          "description": "Debloated fork of the extension \"I don't care about cookies\""
-        },
-        {
-          "name": "openstyles/stylus",
-          "url": "https://github.com/openstyles/stylus",
-          "description": "Stylus - Userstyles Manager"
-        },
-        {
-          "name": "philc/vimium",
-          "url": "https://github.com/philc/vimium",
-          "description": "The hacker's browser."
-        },
-        {
-          "name": "refined-github/refined-github",
-          "url": "https://github.com/refined-github/refined-github",
-          "description": ":octocat: Browser extension that simplifies the GitHub interface and adds useful features"
-        },
-        {
-          "name": "rkd77/elinks",
-          "url": "https://github.com/rkd77/elinks",
-          "description": "Fork of elinks"
-        },
-        {
-          "name": "ruffle-rs/ruffle",
-          "url": "https://github.com/ruffle-rs/ruffle",
-          "description": "A Flash Player emulator written in Rust"
-        },
-        {
-          "name": "Sainan/WebHID-for-Firefox",
-          "url": "https://github.com/Sainan/WebHID-for-Firefox",
-          "description": "A WebExtension & server that work together to provide WebHID APIs on Firefox."
-        },
-        {
-          "name": "sereneblue/chameleon",
-          "url": "https://github.com/sereneblue/chameleon",
-          "description": "WebExtension port of Random Agent Spoofer"
-        },
-        {
-          "name": "Tampermonkey/tampermonkey",
-          "url": "https://github.com/Tampermonkey/tampermonkey",
-          "description": "Tampermonkey is the most popular userscript manager, with over 10 million users. It's available for Chrome, Microsoft Edge, Safari, Opera Next, and Firefox."
-        },
-        {
-          "name": "televator-apps/vimari",
-          "url": "https://github.com/televator-apps/vimari",
-          "description": "Safari port of vimium"
-        },
-        {
-          "name": "tridactyl/tridactyl",
-          "url": "https://github.com/tridactyl/tridactyl",
-          "description": "A Vim-like interface for Firefox, inspired by Vimperator/Pentadactyl."
-        },
-        {
-          "name": "ungoogled-software/ungoogled-chromium",
-          "url": "https://github.com/ungoogled-software/ungoogled-chromium",
-          "description": "Google Chromium, sans integration with Google"
-        },
-        {
-          "name": "userstyles-world/userstyles.world",
-          "url": "https://github.com/userstyles-world/userstyles.world",
-          "description": "⭐ Website to browse and share UserCSS userstyles.  A modern replacement for UserStyles.org made by the userstyles community."
-        },
-        {
-          "name": "violentmonkey/violentmonkey",
-          "url": "https://github.com/violentmonkey/violentmonkey",
-          "description": "Violentmonkey provides userscripts support for browsers. It works on browsers with WebExtensions support."
-        },
-        {
-          "name": "xiaoxiaoflood/firefox-scripts",
-          "url": "https://github.com/xiaoxiaoflood/firefox-scripts",
-          "description": "userChromeJS / autoconfig.js and extensions"
-        },
-        {
-          "name": "yokoffing/Betterfox",
-          "url": "https://github.com/yokoffing/Betterfox",
-          "description": "Firefox user.js for optimal privacy and security. Your favorite browser, but better."
-        },
-        {
-          "name": "zen-browser/desktop",
-          "url": "https://github.com/zen-browser/desktop",
-          "description": "Welcome to a calmer internet"
-        },
-        {
-          "name": "zenbu-labs/terminal-browser",
-          "url": "https://github.com/zenbu-labs/terminal-browser",
-          "description": "A real browser inside your terminal"
-        }
-      ]
-    },
-    {
       "name": "System & Monitoring",
       "slug": "system-monitoring",
       "description": "System monitors, fetch tools and machine info.",
@@ -4892,309 +5205,6 @@
       ]
     },
     {
-      "name": "Git & GitHub",
-      "slug": "git-github",
-      "description": "Git, jj and GitHub tooling: clients, TUIs, hooks, actions and profile widgets.",
-      "url": "https://github.com/stars/DivitMittal/lists/git-github",
-      "repos": [
-        {
-          "name": "actions/checkout",
-          "url": "https://github.com/actions/checkout",
-          "description": "Action for checking out a repo"
-        },
-        {
-          "name": "actions/runner",
-          "url": "https://github.com/actions/runner",
-          "description": "The Runner for GitHub Actions :rocket:"
-        },
-        {
-          "name": "actions/runner-images",
-          "url": "https://github.com/actions/runner-images",
-          "description": "GitHub Actions runner images"
-        },
-        {
-          "name": "antonkomarev/github-profile-views-counter",
-          "url": "https://github.com/antonkomarev/github-profile-views-counter",
-          "description": "It counts how many times your GitHub profile has been viewed. Free cloud micro-service."
-        },
-        {
-          "name": "ashkulz/committers.top",
-          "url": "https://github.com/ashkulz/committers.top",
-          "description": "CLI tool which uses the GitHub GraphQL API to rank users according to number of contributions, and corresponding static website."
-        },
-        {
-          "name": "astral-sh/setup-uv",
-          "url": "https://github.com/astral-sh/setup-uv",
-          "description": "Set up your GitHub Actions workflow with a specific version of https://docs.astral.sh/uv/"
-        },
-        {
-          "name": "badges/shields",
-          "url": "https://github.com/badges/shields",
-          "description": "Concise, consistent, and legible badges in SVG and raster format"
-        },
-        {
-          "name": "cachix/cachix-action",
-          "url": "https://github.com/cachix/cachix-action",
-          "description": "Build software only once and put it in a global cache"
-        },
-        {
-          "name": "chmouel/lazyworktree",
-          "url": "https://github.com/chmouel/lazyworktree",
-          "description": "Easy Git worktree management CLI and TUI for the terminal."
-        },
-        {
-          "name": "cicirello/generate-sitemap",
-          "url": "https://github.com/cicirello/generate-sitemap",
-          "description": "Generate an XML sitemap for a GitHub Pages site using GitHub Actions"
-        },
-        {
-          "name": "cli/cli",
-          "url": "https://github.com/cli/cli",
-          "description": "GitHub’s official command line tool"
-        },
-        {
-          "name": "conventional-commits/conventionalcommits.org",
-          "url": "https://github.com/conventional-commits/conventionalcommits.org",
-          "description": "The conventional commits specification"
-        },
-        {
-          "name": "Cretezy/lazyjj",
-          "url": "https://github.com/Cretezy/lazyjj",
-          "description": "TUI for Jujutsu/jj"
-        },
-        {
-          "name": "dandavison/delta",
-          "url": "https://github.com/dandavison/delta",
-          "description": "An interface for git, diff, blame, grep/ripgrep, and local code review"
-        },
-        {
-          "name": "DenverCoder1/github-readme-streak-stats",
-          "url": "https://github.com/DenverCoder1/github-readme-streak-stats",
-          "description": "🔥 Stay motivated and show off your contribution streak! 🌟 Display your total contributions, current streak, and longest streak on your GitHub profile README"
-        },
-        {
-          "name": "DeterminateSystems/nix-installer-action",
-          "url": "https://github.com/DeterminateSystems/nix-installer-action",
-          "description": "The Github Action for the Determinate Nix Installer"
-        },
-        {
-          "name": "DeterminateSystems/update-flake-lock",
-          "url": "https://github.com/DeterminateSystems/update-flake-lock",
-          "description": "Automatically refresh your Nix Flakes."
-        },
-        {
-          "name": "DivitMittal/DivitMittal",
-          "url": "https://github.com/DivitMittal/DivitMittal",
-          "description": "GitHub profile README with SVG metrics, language and pinned-repository cards rendered hourly by GitHub Actions workflows that are generated from Nix"
-        },
-        {
-          "name": "DivitMittal/forge-tofu",
-          "url": "https://github.com/DivitMittal/forge-tofu",
-          "description": "Nix data compiled by terranix, reconciled by OpenTofu: repositories, branch protection and Actions environments across GitHub, GitLab, Codeberg, gitea.com and SourceHut, one Terragrunt unit per forge"
-        },
-        {
-          "name": "dlvhdr/gh-dash",
-          "url": "https://github.com/dlvhdr/gh-dash",
-          "description": "A rich terminal UI for GitHub that doesn't break your flow."
-        },
-        {
-          "name": "drknzz/GitHub-Achievements",
-          "url": "https://github.com/drknzz/GitHub-Achievements",
-          "description": "🔥 A Complete List of GitHub Profile Badges and Achievements 🔥"
-        },
-        {
-          "name": "elasticdog/transcrypt",
-          "url": "https://github.com/elasticdog/transcrypt",
-          "description": "transparently encrypt files within a git repository"
-        },
-        {
-          "name": "eli64s/readme-ai",
-          "url": "https://github.com/eli64s/readme-ai",
-          "description": "README file generator, powered by AI."
-        },
-        {
-          "name": "EvanLi/Github-Ranking",
-          "url": "https://github.com/EvanLi/Github-Ranking",
-          "description": ":star:Github Ranking:star: Github stars and forks ranking list. Github Top100 stars list of different languages. Automatically update daily. | Github仓库排名，每日自动更新"
-        },
-        {
-          "name": "FantasticFiasco/action-update-license-year",
-          "url": "https://github.com/FantasticFiasco/action-update-license-year",
-          "description": "GitHub Action that in a pull request updates the copyright year(s) in your license file."
-        },
-        {
-          "name": "gayanvoice/top-github-users",
-          "url": "https://github.com/gayanvoice/top-github-users",
-          "description": "Check your ranking in GitHub! Don't forget to star ⭐ this repository."
-        },
-        {
-          "name": "gennaro-tedesco/gh-f",
-          "url": "https://github.com/gennaro-tedesco/gh-f",
-          "description": "🔎 the ultimate compact fzf gh extension"
-        },
-        {
-          "name": "ghfetch/ghfetch",
-          "url": "https://github.com/ghfetch/ghfetch",
-          "description": "A nice way to display CLI Github user / repo / organization info inspired in neofetch"
-        },
-        {
-          "name": "git-lfs/git-lfs",
-          "url": "https://github.com/git-lfs/git-lfs",
-          "description": "Git extension for versioning large files"
-        },
-        {
-          "name": "git/git",
-          "url": "https://github.com/git/git",
-          "description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements."
-        },
-        {
-          "name": "github-linguist/linguist",
-          "url": "https://github.com/github-linguist/linguist",
-          "description": "Language Savant. If your repository's language is being reported incorrectly, send us a pull request!"
-        },
-        {
-          "name": "github/dmca",
-          "url": "https://github.com/github/dmca",
-          "description": "Repository with text of DMCA takedown notices as received. GitHub does not endorse or adopt any assertion contained in the following notices. Users identified in the notices are presumed innocent until proven guilty. Additional information about our DMCA policy can be found at"
-        },
-        {
-          "name": "github/gh-skyline",
-          "url": "https://github.com/github/gh-skyline",
-          "description": "A GitHub CLI extension to generate a 3D model of your GitHub contribution history"
-        },
-        {
-          "name": "gitranks/gitranks-ui",
-          "url": "https://github.com/gitranks/gitranks-ui",
-          "description": "GitHub rankings, analytics and README badges for developers, repositories and organizations."
-        },
-        {
-          "name": "imgbot/Imgbot",
-          "url": "https://github.com/imgbot/Imgbot",
-          "description": "An Azure Function solution to crawl through all of your image files in GitHub and losslessly compress them. This will make the file size go down, but leave the dimensions and quality untouched. Once it's done, ImgBot will open a pull request for you to review and merge. help@imgbot.net"
-        },
-        {
-          "name": "integrations/terraform-provider-github",
-          "url": "https://github.com/integrations/terraform-provider-github",
-          "description": "Terraform GitHub provider"
-        },
-        {
-          "name": "j178/prek",
-          "url": "https://github.com/j178/prek",
-          "description": "⚡ A fast Git hook manager written in Rust, designed as a drop-in alternative to pre-commit, reimagined."
-        },
-        {
-          "name": "jesseduffield/lazygit",
-          "url": "https://github.com/jesseduffield/lazygit",
-          "description": "simple terminal UI for git commands"
-        },
-        {
-          "name": "jj-vcs/jj",
-          "url": "https://github.com/jj-vcs/jj",
-          "description": "A Git-compatible VCS that is both simple and powerful"
-        },
-        {
-          "name": "jnsahaj/lumen",
-          "url": "https://github.com/jnsahaj/lumen",
-          "description": "Beautiful git diff viewer, generate commits with AI, get summary of changes, all from the CLI"
-        },
-        {
-          "name": "jrnxf/gh-eco",
-          "url": "https://github.com/jrnxf/gh-eco",
-          "description": "🦎 gh cli extension to explore the ecosystem"
-        },
-        {
-          "name": "k0kubun/gitstar-ranking",
-          "url": "https://github.com/k0kubun/gitstar-ranking",
-          "description": "GitHub star ranking for users, organizations and repositories"
-        },
-        {
-          "name": "lowlighter/metrics",
-          "url": "https://github.com/lowlighter/metrics",
-          "description": "📊 An infographics generator with 30+ plugins and 300+ options to display stats about your GitHub account and render them as SVG, Markdown, PDF or JSON!"
-        },
-        {
-          "name": "lumbroso-commons/free-disk-space",
-          "url": "https://github.com/lumbroso-commons/free-disk-space",
-          "description": ":octocat:⚙️🗑️ A GitHub Action to free disk space on an Ubuntu runner."
-        },
-        {
-          "name": "material-extensions/material-icons-browser-extension",
-          "url": "https://github.com/material-extensions/material-icons-browser-extension",
-          "description": "Material Design icons for web browsers"
-        },
-        {
-          "name": "meiji163/gh-notify",
-          "url": "https://github.com/meiji163/gh-notify",
-          "description": "GitHub CLI extension to display GitHub notifications"
-        },
-        {
-          "name": "MintArchit/gh-contribs",
-          "url": "https://github.com/MintArchit/gh-contribs",
-          "description": "GitHub Contribution Graph CLI"
-        },
-        {
-          "name": "mshibanami/GitHubTrendingRSS",
-          "url": "https://github.com/mshibanami/GitHubTrendingRSS",
-          "description": "Unofficial RSS feed generator for GitHub Trending"
-        },
-        {
-          "name": "orangekame3/ghfetch",
-          "url": "https://github.com/orangekame3/ghfetch",
-          "description": ":octocat: ghfetch is a CLI tool to fetch GitHub user information and show like neofetch."
-        },
-        {
-          "name": "pre-commit/pre-commit",
-          "url": "https://github.com/pre-commit/pre-commit",
-          "description": "A framework for managing and maintaining multi-language pre-commit hooks."
-        },
-        {
-          "name": "Schweinepriester/github-profile-achievements",
-          "url": "https://github.com/Schweinepriester/github-profile-achievements",
-          "description": "A collection listing all Achievements available on the GitHub profile 🏆"
-        },
-        {
-          "name": "stats-organization/github-readme-stats",
-          "url": "https://github.com/stats-organization/github-readme-stats",
-          "description": ":zap: Dynamically generated stats for your github readmes"
-        },
-        {
-          "name": "stats-organization/github-readme-stats-action",
-          "url": "https://github.com/stats-organization/github-readme-stats-action",
-          "description": "GitHub Action to generate GitHub Readme Stats cards."
-        },
-        {
-          "name": "stats-organization/github-stats-extended",
-          "url": "https://github.com/stats-organization/github-stats-extended",
-          "description": "Dynamically generate GitHub stats for your READMEs."
-        },
-        {
-          "name": "vilmibm/gh-screensaver",
-          "url": "https://github.com/vilmibm/gh-screensaver",
-          "description": "full terminal animations"
-        },
-        {
-          "name": "webfactory/ssh-agent",
-          "url": "https://github.com/webfactory/ssh-agent",
-          "description": "GitHub Action to setup `ssh-agent` with a private key"
-        },
-        {
-          "name": "yetidevworks/drydock",
-          "url": "https://github.com/yetidevworks/drydock",
-          "description": "What's uncommitted, unpushed, and unreleased across every repo you own. A live TUI dashboard for a fleet of git repos."
-        },
-        {
-          "name": "yhype/yhype-feedback",
-          "url": "https://github.com/yhype/yhype-feedback",
-          "description": "Ÿ HŸPE Feedback"
-        },
-        {
-          "name": "yusukebe/gh-markdown-preview",
-          "url": "https://github.com/yusukebe/gh-markdown-preview",
-          "description": "GitHub CLI extension to preview Markdown looks like GitHub."
-        }
-      ]
-    },
-    {
       "name": "Editors · VS Code & Others",
       "slug": "editors-vs-code-others",
       "description": "VS Code extensions and other editors and IDEs.",
@@ -5462,14 +5472,14 @@
           "description": ""
         },
         {
-          "name": "DivitMittal/hammerspoon-nix",
-          "url": "https://github.com/DivitMittal/hammerspoon-nix",
-          "description": "Home Manager module for Hammerspoon on macOS with declarative package, config path and Spoons, plus a Lua configuration for yabai window control, pseudo-modifier keys and warpd pointer modes"
-        },
-        {
           "name": "DivitMittal/tidalcycles-nix",
           "url": "https://github.com/DivitMittal/tidalcycles-nix",
           "description": "Home Manager module for the TidalCycles signal chain: GHCi boot scripts, OSC targets, SuperCollider server and SuperDirt startup generated from one option tree, with latency and polyphony profiles"
+        },
+        {
+          "name": "DivitMittal/TLTR-userspace",
+          "url": "https://github.com/DivitMittal/TLTR-userspace",
+          "description": "Cross-platform userspace companion for TLTR: window management, pseudo-modifiers (F16/F17/Hyper) and pointer modes for macOS (Hammerspoon + yabai), Linux (Sway) and Windows (AutoHotkey v2 + Komorebi), packaged with Home Manager and nix-win modules"
         },
         {
           "name": "ekstranix/home-manager-option-search",
@@ -6090,12 +6100,12 @@
         {
           "name": "emacs-straight/minimap",
           "url": "https://github.com/emacs-straight/minimap",
-          "description": "Mirror of the minimap package from GNU ELPA, current as of 2026-12-27"
+          "description": "Mirror of the minimap package from GNU ELPA, current as of 2026-12-30"
         },
         {
           "name": "emacs-straight/org-mode",
           "url": "https://github.com/emacs-straight/org-mode",
-          "description": "Mirror of org-mode from Savannah, current as of 2026-12-27"
+          "description": "Mirror of org-mode from Savannah, current as of 2026-12-30"
         },
         {
           "name": "emacs-tw/awesome-emacs",
@@ -6618,9 +6628,29 @@
   ],
   "uncategorized": [
     {
+      "name": "Irithell/sonik",
+      "url": "https://github.com/Irithell/sonik",
+      "description": "Chromaprint acoustic fingerprinting and PCM signal extraction CLI and stdio worker."
+    },
+    {
       "name": "occivink/mpv-image-viewer",
       "url": "https://github.com/occivink/mpv-image-viewer",
       "description": "Configuration, scripts and tips for using mpv as an image viewer"
+    },
+    {
+      "name": "Project-VORP/vorp",
+      "url": "https://github.com/Project-VORP/vorp",
+      "description": "Peer-to-peer encrypted file transfer to your friends. AGPL-3.0."
+    },
+    {
+      "name": "SeOne-Labs/qshield",
+      "url": "https://github.com/SeOne-Labs/qshield",
+      "description": "QShield documentation, synthetic reports and feedback for teams reviewing hybrid TLS connections."
+    },
+    {
+      "name": "swapnesia/elevenrust",
+      "url": "https://github.com/swapnesia/elevenrust",
+      "description": "ElevenRust Desktop | Native Windows 11 shell, taskbar, Start menu and File Explorer in Rust"
     }
   ]
 }
